@@ -1,0 +1,199 @@
+{
+  "protocol": {
+    "models": {
+      "reference": {
+        "path": "runs/student_ppo_three_day_20261127/block_06/reference/training/base/committed/task_002048/model.zip",
+        "sha256": "801cea2e6ad43f0e736703d5057faa35bdf173dd6c7a47e9e89283ced4194223"
+      },
+      "candidate": {
+        "path": "runs/student_ppo_three_day_20261127/block_06/candidate/training/base/committed/task_002048/model.zip",
+        "sha256": "d4eb81854c20d8b553889dc8cc8f3aaefaa7bca8afe2b8845f517437459bab43"
+      }
+    },
+    "seeds": [
+      3277110600,
+      3277110601,
+      3277110602,
+      3277110603,
+      3277110604,
+      3277110605,
+      3277110606,
+      3277110607
+    ],
+    "cap": 20000
+  },
+  "arms": {
+    "candidate": {
+      "experiment": {
+        "beta": 0.3,
+        "reward_profile": "default"
+      },
+      "seed": 3276110600,
+      "steps": 8388608,
+      "seconds": 11384.084,
+      "report": "reports/experiments/student_ppo_three_day_20261127_b06_candidate.json",
+      "codex_reviews": 4,
+      "codex_decisions": 5,
+      "checkpoint": {
+        "path": "runs/student_ppo_three_day_20261127/block_06/candidate/training/base/committed/task_002048/model.zip",
+        "sha256": "d4eb81854c20d8b553889dc8cc8f3aaefaa7bca8afe2b8845f517437459bab43"
+      }
+    },
+    "reference": {
+      "experiment": {
+        "beta": 0.3,
+        "reward_profile": "survival_balanced_v1"
+      },
+      "seed": 3276110600,
+      "steps": 8388608,
+      "seconds": 11580.828,
+      "report": "reports/experiments/student_ppo_three_day_20261127_b06_reference.json",
+      "codex_reviews": 4,
+      "codex_decisions": 5,
+      "checkpoint": {
+        "path": "runs/student_ppo_three_day_20261127/block_06/reference/training/base/committed/task_002048/model.zip",
+        "sha256": "801cea2e6ad43f0e736703d5057faa35bdf173dd6c7a47e9e89283ced4194223"
+      }
+    }
+  },
+  "pairs": [
+    {
+      "seed": 3277110600,
+      "shared_pieces": 7757,
+      "reference": {
+        "pieces": 20000,
+        "over": false,
+        "height_ge_12": 117,
+        "common_score": 84402900
+      },
+      "candidate": {
+        "pieces": 7757,
+        "over": true,
+        "height_ge_12": 62,
+        "common_score": 86588400
+      }
+    },
+    {
+      "seed": 3277110601,
+      "shared_pieces": 11446,
+      "reference": {
+        "pieces": 11446,
+        "over": true,
+        "height_ge_12": 147,
+        "common_score": 183133300
+      },
+      "candidate": {
+        "pieces": 16183,
+        "over": true,
+        "height_ge_12": 229,
+        "common_score": 189845800
+      }
+    },
+    {
+      "seed": 3277110602,
+      "shared_pieces": 20000,
+      "reference": {
+        "pieces": 20000,
+        "over": false,
+        "height_ge_12": 113,
+        "common_score": 561002500
+      },
+      "candidate": {
+        "pieces": 20000,
+        "over": false,
+        "height_ge_12": 206,
+        "common_score": 568285500
+      }
+    },
+    {
+      "seed": 3277110603,
+      "shared_pieces": 20000,
+      "reference": {
+        "pieces": 20000,
+        "over": false,
+        "height_ge_12": 47,
+        "common_score": 561476500
+      },
+      "candidate": {
+        "pieces": 20000,
+        "over": false,
+        "height_ge_12": 166,
+        "common_score": 575198600
+      }
+    },
+    {
+      "seed": 3277110604,
+      "shared_pieces": 20000,
+      "reference": {
+        "pieces": 20000,
+        "over": false,
+        "height_ge_12": 182,
+        "common_score": 557773300
+      },
+      "candidate": {
+        "pieces": 20000,
+        "over": false,
+        "height_ge_12": 143,
+        "common_score": 571316900
+      }
+    },
+    {
+      "seed": 3277110605,
+      "shared_pieces": 20000,
+      "reference": {
+        "pieces": 20000,
+        "over": false,
+        "height_ge_12": 72,
+        "common_score": 559545700
+      },
+      "candidate": {
+        "pieces": 20000,
+        "over": false,
+        "height_ge_12": 215,
+        "common_score": 576552100
+      }
+    },
+    {
+      "seed": 3277110606,
+      "shared_pieces": 345,
+      "reference": {
+        "pieces": 345,
+        "over": true,
+        "height_ge_12": 31,
+        "common_score": 143000
+      },
+      "candidate": {
+        "pieces": 20000,
+        "over": false,
+        "height_ge_12": 191,
+        "common_score": 167400
+      }
+    },
+    {
+      "seed": 3277110607,
+      "shared_pieces": 20000,
+      "reference": {
+        "pieces": 20000,
+        "over": false,
+        "height_ge_12": 73,
+        "common_score": 559806100
+      },
+      "candidate": {
+        "pieces": 20000,
+        "over": false,
+        "height_ge_12": 198,
+        "common_score": 577333900
+      }
+    }
+  ],
+  "summary": {
+    "common_score_ratio": 1.0254313972237257,
+    "reference_deaths": 2,
+    "candidate_deaths": 2,
+    "reference_pieces": 131791,
+    "candidate_pieces": 143940,
+    "reference_high_fraction": 0.005933637350046665,
+    "candidate_high_fraction": 0.009795748228428512
+  },
+  "ended_at": "2026-11-29T13:16:07+08:00"
+}
