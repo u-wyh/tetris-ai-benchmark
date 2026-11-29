@@ -1,0 +1,396 @@
+{
+  "protocol": {
+    "start": "2026-11-29T21:45:24+08:00",
+    "end": "2026-11-30T03:25:24+08:00",
+    "minimum_training_seconds": 7200,
+    "target_training_seconds": 43200,
+    "training_config_sha256": "3ecb168e7e2bdc71f5f412cf532affed72d9bb930724167206fdaaea553662e2",
+    "variants": {
+      "base": {
+        "seed_offset": 0,
+        "height": 0.0,
+        "beta": 0.3,
+        "learning_rate": 3e-05
+      }
+    },
+    "development_seeds": [
+      3266112500,
+      3266112501,
+      3266112502,
+      3266112503
+    ],
+    "live_review_interval_seconds": 1800,
+    "source_sha256": "e40bfad269566c052d880cb01857f5bd998e22a1730c6a71d75845387f605914"
+  },
+  "training": {
+    "base": {
+      "steps": 8388608,
+      "task": 2048,
+      "training_seconds": 11335.648,
+      "recent_training_metrics": {
+        "reference_kl": 0.10880884408252313,
+        "gradient_norm": 27.35191673897207,
+        "mean_risk_increase": 0.02581787109375,
+        "mean_height_penalty": 0.0
+      }
+    }
+  },
+  "stages": [
+    {
+      "stage": 1,
+      "variant": "base",
+      "training_guard": {
+        "at": "2026-11-29T22:30:27+08:00",
+        "outcome": "command_failed:timeout",
+        "exit_code": 1,
+        "wall_seconds": 2701.97,
+        "final_cpu_quota": 250
+      },
+      "committed": {
+        "steps": 1961984,
+        "task": 479,
+        "training_seconds": 2639.167,
+        "recent_training_metrics": {
+          "reference_kl": 0.0972908609546721,
+          "gradient_norm": 12.834356302767992,
+          "mean_risk_increase": 0.0250244140625,
+          "mean_height_penalty": 0.0
+        }
+      },
+      "training_seconds": 2639.167,
+      "live_reviews": [
+        {
+          "source": "local_codex",
+          "action": "continue",
+          "reason": "已提交检查点推进至 1,306,624 步。当前只有一次观测，尚无可判断的趋势，也没有提前开展配对游戏评估的具体依据。",
+          "at": "2026-11-29T22:15:34+08:00",
+          "steps": 1306624,
+          "recent_training_metrics": {
+            "reference_kl": 0.09069235029164702,
+            "gradient_norm": 35.302576303854586,
+            "mean_risk_increase": 0.0291748046875,
+            "mean_height_penalty": 0.0
+          },
+          "applied": false
+        }
+      ],
+      "checkpoint": {
+        "path": "/home/wyh/projects/tetris-ai-benchmark/runs/student_ppo_three_day_20261127/block_08/candidate/stages/01/candidate.zip",
+        "sha256": "6c3c8fc25ed8cb2c40eaaacb4d6ef6b6168b70f947d60ac0ea60343f231a28ea"
+      },
+      "evaluation_attempts": [
+        {
+          "at": "2026-11-29T22:31:55+08:00",
+          "outcome": "completed",
+          "exit_code": 0,
+          "wall_seconds": 87.928,
+          "final_cpu_quota": 250
+        }
+      ],
+      "evaluation": {
+        "common_score_ratio": 1.5392405625368712,
+        "reference_deaths": 0,
+        "candidate_deaths": 0,
+        "reference_pieces": 16384,
+        "candidate_pieces": 16384,
+        "reference_high_fraction": 0.00067138671875,
+        "candidate_high_fraction": 0.01300048828125
+      },
+      "judge_attempts": [
+        {
+          "source": "local_codex",
+          "action": "continue",
+          "reason": "4 个种子在相同的 4096 块下均提分，总分高 53.9%，双方均无提前结束。4 个种子的高堆叠次数均增加，总占比从 0.067% 升至 1.30%。相对冻结学生的 KL 为 0.097，目前仅有一个阶段，继续观察堆叠风险和策略偏离是否扩大。"
+        }
+      ],
+      "decision": {
+        "source": "local_codex",
+        "action": "continue",
+        "reason": "4 个种子在相同的 4096 块下均提分，总分高 53.9%，双方均无提前结束。4 个种子的高堆叠次数均增加，总占比从 0.067% 升至 1.30%。相对冻结学生的 KL 为 0.097，目前仅有一个阶段，继续观察堆叠风险和策略偏离是否扩大。"
+      }
+    },
+    {
+      "stage": 2,
+      "variant": "base",
+      "training_guard": {
+        "at": "2026-11-29T23:17:12+08:00",
+        "outcome": "command_failed:timeout",
+        "exit_code": 1,
+        "wall_seconds": 2701.813,
+        "final_cpu_quota": 250
+      },
+      "committed": {
+        "steps": 3891200,
+        "task": 950,
+        "training_seconds": 5262.465,
+        "recent_training_metrics": {
+          "reference_kl": 0.10764305405318737,
+          "gradient_norm": 31.107279017940165,
+          "mean_risk_increase": 0.0277099609375,
+          "mean_height_penalty": 0.0
+        }
+      },
+      "training_seconds": 5262.465,
+      "live_reviews": [
+        {
+          "source": "local_codex",
+          "action": "continue",
+          "reason": "已提交步数从约196万增至324万。上次配对评估得分为参考的1.54倍，双方均无死亡，但候选策略的高堆叠占比更高。目前只有一个训练指标采样点，尚无明确的恶化趋势支持提前评估。",
+          "at": "2026-11-29T23:02:20+08:00",
+          "steps": 3244032,
+          "recent_training_metrics": {
+            "reference_kl": 0.10464187473990023,
+            "gradient_norm": 21.215153119154277,
+            "mean_risk_increase": 0.016815185546875,
+            "mean_height_penalty": 0.0
+          },
+          "applied": false
+        }
+      ],
+      "checkpoint": {
+        "path": "/home/wyh/projects/tetris-ai-benchmark/runs/student_ppo_three_day_20261127/block_08/candidate/stages/02/candidate.zip",
+        "sha256": "0e66b9cd20d725f64039404f46bb665842a0ead5b3dedf0b1c7857ef8d1b1969"
+      },
+      "evaluation_attempts": [
+        {
+          "at": "2026-11-29T23:18:32+08:00",
+          "outcome": "completed",
+          "exit_code": 0,
+          "wall_seconds": 79.629,
+          "final_cpu_quota": 250
+        }
+      ],
+      "evaluation": {
+        "common_score_ratio": 1.4975196864051064,
+        "reference_deaths": 0,
+        "candidate_deaths": 1,
+        "reference_pieces": 16384,
+        "candidate_pieces": 13650,
+        "reference_high_fraction": 0.00067138671875,
+        "candidate_high_fraction": 0.01772893772893773
+      },
+      "judge_attempts": [
+        {
+          "source": "local_codex",
+          "action": "continue",
+          "reason": "四个种子的同长度得分均领先，总分为冻结学生的 1.50 倍，前一阶段为 1.54 倍。四个种子的高堆叠次数均更多，候选高堆叠率从 1.30% 升至 1.77%，冻结学生两阶段均为 0.067%。本阶段候选在一个种子上于第 1362 块实际结束，前一阶段双方均无提前结束。当前相对冻结学生的 KL 为 0.108，缺少前一阶段数值来判断漂移趋势。仅允许继续，本开发集不足以支持部署。"
+        }
+      ],
+      "decision": {
+        "source": "local_codex",
+        "action": "continue",
+        "reason": "四个种子的同长度得分均领先，总分为冻结学生的 1.50 倍，前一阶段为 1.54 倍。四个种子的高堆叠次数均更多，候选高堆叠率从 1.30% 升至 1.77%，冻结学生两阶段均为 0.067%。本阶段候选在一个种子上于第 1362 块实际结束，前一阶段双方均无提前结束。当前相对冻结学生的 KL 为 0.108，缺少前一阶段数值来判断漂移趋势。仅允许继续，本开发集不足以支持部署。"
+      }
+    },
+    {
+      "stage": 3,
+      "variant": "base",
+      "training_guard": {
+        "at": "2026-11-30T00:03:48+08:00",
+        "outcome": "command_failed:timeout",
+        "exit_code": 1,
+        "wall_seconds": 2701.808,
+        "final_cpu_quota": 250
+      },
+      "committed": {
+        "steps": 5808128,
+        "task": 1418,
+        "training_seconds": 7876.171,
+        "recent_training_metrics": {
+          "reference_kl": 0.1169191122171469,
+          "gradient_norm": 25.695690789818762,
+          "mean_risk_increase": 0.02197265625,
+          "mean_height_penalty": 0.0
+        }
+      },
+      "training_seconds": 7876.171,
+      "live_reviews": [
+        {
+          "source": "local_codex",
+          "action": "continue",
+          "reason": "已提交步数从 3,891,200 增至 5,169,152。上次评估中候选得分更高，但死亡更多、高堆叠占比也更高。当前仅有一组近期训练指标，无法判断这些问题是否在恶化，暂无提前配对评估的依据。",
+          "at": "2026-11-29T23:48:57+08:00",
+          "steps": 5169152,
+          "recent_training_metrics": {
+            "reference_kl": 0.109160767798312,
+            "gradient_norm": 22.39942805096507,
+            "mean_risk_increase": 0.022308349609375,
+            "mean_height_penalty": 0.0
+          },
+          "applied": false
+        }
+      ],
+      "checkpoint": {
+        "path": "/home/wyh/projects/tetris-ai-benchmark/runs/student_ppo_three_day_20261127/block_08/candidate/stages/03/candidate.zip",
+        "sha256": "9c2ecf6971d64a53aec4415b361419fa85f9f01f39e7b7f8c60ad56305b608f3"
+      },
+      "evaluation_attempts": [
+        {
+          "at": "2026-11-30T00:05:09+08:00",
+          "outcome": "completed",
+          "exit_code": 0,
+          "wall_seconds": 81.658,
+          "final_cpu_quota": 250
+        }
+      ],
+      "evaluation": {
+        "common_score_ratio": 1.5763283266438504,
+        "reference_deaths": 0,
+        "candidate_deaths": 1,
+        "reference_pieces": 16384,
+        "candidate_pieces": 14668,
+        "reference_high_fraction": 0.00067138671875,
+        "candidate_high_fraction": 0.0147941096263976
+      },
+      "judge_attempts": [
+        {
+          "source": "local_codex",
+          "action": "continue",
+          "reason": "三阶段同长度得分均领先，本阶段四个种子均领先，合计为冻结学生的 1.58 倍。但三个阶段均有更高的高堆比例，其中两个阶段各提前结束一局，本阶段在第 2380 块结束。当前相对冻结学生的 KL 为 0.117，已有策略偏离，但未伴随得分下降。继续观察高堆和提前结束是否持续。"
+        }
+      ],
+      "decision": {
+        "source": "local_codex",
+        "action": "continue",
+        "reason": "三阶段同长度得分均领先，本阶段四个种子均领先，合计为冻结学生的 1.58 倍。但三个阶段均有更高的高堆比例，其中两个阶段各提前结束一局，本阶段在第 2380 块结束。当前相对冻结学生的 KL 为 0.117，已有策略偏离，但未伴随得分下降。继续观察高堆和提前结束是否持续。"
+      }
+    },
+    {
+      "stage": 4,
+      "variant": "base",
+      "training_guard": {
+        "at": "2026-11-30T00:50:24+08:00",
+        "outcome": "command_failed:timeout",
+        "exit_code": 1,
+        "wall_seconds": 2701.687,
+        "final_cpu_quota": 250
+      },
+      "committed": {
+        "steps": 7749632,
+        "task": 1892,
+        "training_seconds": 10470.253,
+        "recent_training_metrics": {
+          "reference_kl": 0.10060833242023363,
+          "gradient_norm": 29.043838362395764,
+          "mean_risk_increase": 0.022125244140625,
+          "mean_height_penalty": 0.0
+        }
+      },
+      "training_seconds": 10470.253,
+      "live_reviews": [
+        {
+          "source": "local_codex",
+          "action": "continue",
+          "reason": "已提交步数较段首增加约129万。上次配对评估中，候选得分更高，但死亡和高堆叠比例也更高。当前只有一组近期训练指标，尚无明确趋势支持提前评估。",
+          "at": "2026-11-30T00:35:35+08:00",
+          "steps": 7102464,
+          "recent_training_metrics": {
+            "reference_kl": 0.1013416945701465,
+            "gradient_norm": 39.51325489394367,
+            "mean_risk_increase": 0.027740478515625,
+            "mean_height_penalty": 0.0
+          },
+          "applied": false
+        }
+      ],
+      "checkpoint": {
+        "path": "/home/wyh/projects/tetris-ai-benchmark/runs/student_ppo_three_day_20261127/block_08/candidate/stages/04/candidate.zip",
+        "sha256": "1549f6727d2d0aac7973ea8f7204e062e69db927395b1c6020519c9342d1285e"
+      },
+      "evaluation_attempts": [
+        {
+          "at": "2026-11-30T00:51:50+08:00",
+          "outcome": "completed",
+          "exit_code": 0,
+          "wall_seconds": 85.754,
+          "final_cpu_quota": 250
+        }
+      ],
+      "evaluation": {
+        "common_score_ratio": 1.5521688629659651,
+        "reference_deaths": 0,
+        "candidate_deaths": 1,
+        "reference_pieces": 16384,
+        "candidate_pieces": 15921,
+        "reference_high_fraction": 0.00067138671875,
+        "candidate_high_fraction": 0.013190126248351234
+      },
+      "judge_attempts": [
+        {
+          "source": "local_codex",
+          "action": "continue",
+          "reason": "本阶段四个种子的同长度得分均领先，总体为冻结学生的 1.55 倍，近四阶段稳定在 1.50–1.58 倍。但四个种子的高堆叠次数均上升，本阶段高堆叠比例为 1.32%，冻结学生为 0.067%。近四阶段有三次各出现一局提前结束，冻结学生均跑满。相对冻结学生的 KL 约为 0.101，已有策略偏移，但未伴随反复掉分。当前仅允许继续，开发集结果不足以支持部署。"
+        }
+      ],
+      "decision": {
+        "source": "local_codex",
+        "action": "continue",
+        "reason": "本阶段四个种子的同长度得分均领先，总体为冻结学生的 1.55 倍，近四阶段稳定在 1.50–1.58 倍。但四个种子的高堆叠次数均上升，本阶段高堆叠比例为 1.32%，冻结学生为 0.067%。近四阶段有三次各出现一局提前结束，冻结学生均跑满。相对冻结学生的 KL 约为 0.101，已有策略偏移，但未伴随反复掉分。当前仅允许继续，开发集结果不足以支持部署。"
+      }
+    },
+    {
+      "stage": 5,
+      "variant": "base",
+      "training_guard": {
+        "at": "2026-11-30T01:07:09+08:00",
+        "outcome": "completed",
+        "exit_code": 0,
+        "wall_seconds": 905.813,
+        "final_cpu_quota": 250
+      },
+      "committed": {
+        "steps": 8388608,
+        "task": 2048,
+        "training_seconds": 11335.648,
+        "recent_training_metrics": {
+          "reference_kl": 0.10880884408252313,
+          "gradient_norm": 27.35191673897207,
+          "mean_risk_increase": 0.02581787109375,
+          "mean_height_penalty": 0.0
+        }
+      },
+      "training_seconds": 11335.648,
+      "live_reviews": [],
+      "checkpoint": {
+        "path": "/home/wyh/projects/tetris-ai-benchmark/runs/student_ppo_three_day_20261127/block_08/candidate/stages/05/candidate.zip",
+        "sha256": "34b7c2dcb1eb0907e686da10006f2e8ecb86278e550e3ae943daf351cc19d6fc"
+      },
+      "evaluation_attempts": [
+        {
+          "at": "2026-11-30T01:08:24+08:00",
+          "outcome": "completed",
+          "exit_code": 0,
+          "wall_seconds": 75.54,
+          "final_cpu_quota": 250
+        }
+      ],
+      "evaluation": {
+        "common_score_ratio": 1.5718068913067589,
+        "reference_deaths": 0,
+        "candidate_deaths": 2,
+        "reference_pieces": 16384,
+        "candidate_pieces": 11936,
+        "reference_high_fraction": 0.00067138671875,
+        "candidate_high_fraction": 0.015499329758713137
+      },
+      "judge_attempts": [
+        {
+          "source": "local_codex",
+          "action": "continue",
+          "reason": "同长度得分为冻结学生的 1.57 倍，4 个种子中 3 个领先，前四阶段也均领先。本轮有 2 局实际提前结束，冻结学生为 0 局，其中一局仅下了 86 块。四个种子的高堆次数均更多，历阶段高堆比例也持续偏高。近期对冻结学生的 KL 为 0.109，已有策略偏移，但未见反复掉分。继续是唯一可用动作。"
+        }
+      ],
+      "decision": {
+        "source": "local_codex",
+        "action": "continue",
+        "reason": "同长度得分为冻结学生的 1.57 倍，4 个种子中 3 个领先，前四阶段也均领先。本轮有 2 局实际提前结束，冻结学生为 0 局，其中一局仅下了 86 块。四个种子的高堆次数均更多，历阶段高堆比例也持续偏高。近期对冻结学生的 KL 为 0.109，已有策略偏移，但未见反复掉分。继续是唯一可用动作。"
+      }
+    }
+  ],
+  "outcome": "completed",
+  "training_seconds": 11335.648,
+  "training_minimum_met": true,
+  "verified_codex_decisions": 5,
+  "verified_codex_live_reviews": 4,
+  "early_evaluations": 0
+}
