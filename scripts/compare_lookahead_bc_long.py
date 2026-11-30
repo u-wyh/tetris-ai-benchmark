@@ -14,7 +14,7 @@ from resume_lookahead_long_validation import ARCHIVE, load_frozen_study, result_
 
 
 POLICIES = ("BC", "E")
-MILESTONES = (10_000, 50_000, 100_000, 200_000)
+MILESTONES = (10_000, 50_000, 100_000, 200_000, 500_000, 1_000_000)
 WORKERS = 2
 
 

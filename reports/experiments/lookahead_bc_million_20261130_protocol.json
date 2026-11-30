@@ -1,0 +1,37 @@
+{
+  "source_protocol_sha256": "0a499ddaf7a7d70f7e238f3af7e9c78a50fa6f3798975d6b9ea3f4344fe20dd3",
+  "source_checkout": "a5946d1c5a47ed9eb9fd6a8dce70e95b150e9d64",
+  "parent_report_sha256": "075a20a96969ffa00c3db78427ab25d7764b39bdb60ed28568a98300e88ec361",
+  "policies": [
+    "BC",
+    "E"
+  ],
+  "seeds": [
+    3102862000,
+    3102862001,
+    3102862002,
+    3102862003,
+    3102862004,
+    3102862005,
+    3102862006,
+    3102862007,
+    3102862008,
+    3102862009,
+    3102862010,
+    3102862011,
+    3102862012,
+    3102862013,
+    3102862014,
+    3102862015
+  ],
+  "parent_cap": 200000,
+  "extension_cap": 1000000,
+  "checkpoint_interval": 10000,
+  "workers": 2,
+  "retained_arrays": [
+    "scores",
+    "lines",
+    "latencies_ms",
+    "codes"
+  ]
+}
