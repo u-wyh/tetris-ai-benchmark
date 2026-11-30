@@ -1,0 +1,18 @@
+[Unit]
+Description=Resume the paired Lookahead and BC long games after the PPO campaign
+After=tetris-ppo-three-day-20261127.service
+ConditionPathExists=!%h/projects/tetris-ai-benchmark/runs/lookahead_bc_long_20261128/published_commit.txt
+StartLimitIntervalSec=1h
+StartLimitBurst=4
+
+[Service]
+Type=exec
+WorkingDirectory=%h/projects/tetris-ai-benchmark
+ExecStart=/bin/bash %h/projects/tetris-ai-benchmark/scripts/run_lookahead_bc_long_20261128.sh
+Restart=on-failure
+RestartSec=5min
+StandardOutput=append:%h/projects/tetris-ai-benchmark/runs/lookahead_bc_long_20261128/queue.log
+StandardError=append:%h/projects/tetris-ai-benchmark/runs/lookahead_bc_long_20261128/queue.log
+
+[Install]
+WantedBy=default.target
