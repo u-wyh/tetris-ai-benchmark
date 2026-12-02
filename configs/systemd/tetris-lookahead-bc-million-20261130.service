@@ -10,8 +10,8 @@ WorkingDirectory=%h/projects/tetris-ai-benchmark
 ExecStart=/bin/bash %h/projects/tetris-ai-benchmark/scripts/run_lookahead_bc_million_20261130.sh
 Restart=on-failure
 RestartSec=5min
-StandardOutput=append:%h/projects/tetris-ai-benchmark/runs/lookahead_bc_million_20261130/queue.log
-StandardError=append:%h/projects/tetris-ai-benchmark/runs/lookahead_bc_million_20261130/queue.log
+StandardOutput=append:%h/projects/tetris-ai-benchmark/runs/lookahead_bc_million_20261130.queue.log
+StandardError=append:%h/projects/tetris-ai-benchmark/runs/lookahead_bc_million_20261130.queue.log
 
 [Install]
 WantedBy=default.target

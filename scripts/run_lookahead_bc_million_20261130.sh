@@ -19,6 +19,11 @@ stop_requested() {
     fi
 }
 
+# A relocated work directory can be unavailable until its filesystem is mounted.
+until [[ -d "$run" ]]; do
+    sleep 30
+done
+
 if [[ ! -s "$run/report.json" ]]; then
     until [[ -z "$(systemctl --user list-units 'tetris-guard-*.service' --state=running --no-legend --no-pager)" ]]; do
         stop_requested
