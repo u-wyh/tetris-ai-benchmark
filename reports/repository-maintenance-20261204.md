@@ -57,3 +57,7 @@ Node.js 24.18.0 的 68 项网页测试通过。Python 3.12.3 的 6 项一致性�
 文档、CI 和安全政策单独同步到 `main`。研发提交保存在[研发归档](https://github.com/u-wyh/tetris-ai-benchmark/tree/archive/hardware-safe-autonomy-20261204)，顶端提交为 `12140adf2ca415055fe9090c7860454f606a2e91`。主线的研究资料入口直接指向归档中的对应文件。
 
 `main` 上的 68 项网页测试与 6 项一致性测试通过，[GitHub CI](https://github.com/u-wyh/tetris-ai-benchmark/actions/runs/47258655666) 结果为成功。2026-12-04T11:24:25+08:00 创建 `archive/hardware-safe-autonomy-20261204` 并删除研发远端分支。GitHub API 确认只剩长期分支 `main` 和 [Dependabot PR #1](https://github.com/u-wyh/tetris-ai-benchmark/pull/1) 的临时分支；此前 14 个历史分支的末端提交经新一轮核对均仍可恢复。
+
+## 主分支保护
+
+2026-12-04T14:18:56+08:00 为 `main` 启用分支保护，禁止强制推送与删除，并对管理员执行同一规则。GitHub API 读回 `protected=true`、`allow_force_pushes=false`、`allow_deletions=false`、`enforce_admins=true`。

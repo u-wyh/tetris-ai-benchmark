@@ -248,3 +248,5 @@
 - 2026-12-04T11:21:08+08:00：按用户要求将 GitHub About 改为中文并从 GitHub 读回确认。将首页、复现手册、CI 和安全政策移植到 `main`；研究资料引用 `12140ad` 中的固定版本。证据：`reports/repository-maintenance-20261204.md`。
 
 - 2026-12-04T11:24:25+08:00：`main` 的文档和 CI 已推送并通过托管验证（run `47258655666`）。已创建 `archive/hardware-safe-autonomy-20261204` 并原子删除研发远端分支；GitHub 读回仅有 `main` 和 Dependabot PR 的临时分支。证据：`reports/repository-maintenance-20261204.md`。
+
+- 2026-12-04T14:18:56+08:00：首次 GitHub 设备码过期，重新授权后为 `main` 启用防强推和防删除保护，对管理员同样生效。GitHub API 读回确认。证据：`reports/repository-maintenance-20261204.md` 的主分支保护记录。
