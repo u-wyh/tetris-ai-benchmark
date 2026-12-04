@@ -1,0 +1,2121 @@
+{
+  "at": "2026-12-04T10:00:12+08:00",
+  "protocol": {
+    "archive_report_sha256": "ea3b6c8d5b29fba0695aaa8ed87437926f06e22a94c5dd5fc642c373d7a8f713",
+    "source_protocol_sha256": "0a499ddaf7a7d70f7e238f3af7e9c78a50fa6f3798975d6b9ea3f4344fe20dd3",
+    "script_sha256": "f60c02bd2dfec58ed5757483ffb51b45e1fb72404be174aeaa9e13ac2038856a",
+    "seeds": [
+      3102862003,
+      3102862007,
+      3102862013
+    ],
+    "window_before_death": 128,
+    "horizon": 512,
+    "switch_height": 10,
+    "recovery_height": 4,
+    "recovery_holes": 2
+  },
+  "cases": [
+    {
+      "seed": 3102862003,
+      "start_pieces": 67286,
+      "death_pieces": 67414,
+      "common_pieces": 128,
+      "final_height": 20,
+      "final_holes": 20,
+      "lines_in_final_10": 0,
+      "trajectory": [
+        {
+          "pieces": 67287,
+          "height": 1,
+          "lines": 26914
+        },
+        {
+          "pieces": 67288,
+          "height": 3,
+          "lines": 26914
+        },
+        {
+          "pieces": 67289,
+          "height": 2,
+          "lines": 26915
+        },
+        {
+          "pieces": 67290,
+          "height": 2,
+          "lines": 26915
+        },
+        {
+          "pieces": 67291,
+          "height": 1,
+          "lines": 26916
+        },
+        {
+          "pieces": 67292,
+          "height": 3,
+          "lines": 26916
+        },
+        {
+          "pieces": 67293,
+          "height": 3,
+          "lines": 26916
+        },
+        {
+          "pieces": 67294,
+          "height": 3,
+          "lines": 26916
+        },
+        {
+          "pieces": 67295,
+          "height": 2,
+          "lines": 26917
+        },
+        {
+          "pieces": 67296,
+          "height": 2,
+          "lines": 26917
+        },
+        {
+          "pieces": 67297,
+          "height": 1,
+          "lines": 26918
+        },
+        {
+          "pieces": 67298,
+          "height": 3,
+          "lines": 26918
+        },
+        {
+          "pieces": 67299,
+          "height": 3,
+          "lines": 26919
+        },
+        {
+          "pieces": 67300,
+          "height": 4,
+          "lines": 26919
+        },
+        {
+          "pieces": 67301,
+          "height": 4,
+          "lines": 26919
+        },
+        {
+          "pieces": 67302,
+          "height": 6,
+          "lines": 26919
+        },
+        {
+          "pieces": 67303,
+          "height": 6,
+          "lines": 26919
+        },
+        {
+          "pieces": 67304,
+          "height": 6,
+          "lines": 26919
+        },
+        {
+          "pieces": 67305,
+          "height": 5,
+          "lines": 26920
+        },
+        {
+          "pieces": 67306,
+          "height": 4,
+          "lines": 26921
+        },
+        {
+          "pieces": 67307,
+          "height": 4,
+          "lines": 26921
+        },
+        {
+          "pieces": 67308,
+          "height": 3,
+          "lines": 26922
+        },
+        {
+          "pieces": 67309,
+          "height": 3,
+          "lines": 26922
+        },
+        {
+          "pieces": 67310,
+          "height": 5,
+          "lines": 26922
+        },
+        {
+          "pieces": 67311,
+          "height": 5,
+          "lines": 26922
+        },
+        {
+          "pieces": 67312,
+          "height": 5,
+          "lines": 26922
+        },
+        {
+          "pieces": 67313,
+          "height": 5,
+          "lines": 26922
+        },
+        {
+          "pieces": 67314,
+          "height": 5,
+          "lines": 26922
+        },
+        {
+          "pieces": 67315,
+          "height": 6,
+          "lines": 26922
+        },
+        {
+          "pieces": 67316,
+          "height": 5,
+          "lines": 26923
+        },
+        {
+          "pieces": 67317,
+          "height": 5,
+          "lines": 26923
+        },
+        {
+          "pieces": 67318,
+          "height": 5,
+          "lines": 26923
+        },
+        {
+          "pieces": 67319,
+          "height": 3,
+          "lines": 26925
+        },
+        {
+          "pieces": 67320,
+          "height": 5,
+          "lines": 26925
+        },
+        {
+          "pieces": 67321,
+          "height": 5,
+          "lines": 26925
+        },
+        {
+          "pieces": 67322,
+          "height": 5,
+          "lines": 26925
+        },
+        {
+          "pieces": 67323,
+          "height": 5,
+          "lines": 26925
+        },
+        {
+          "pieces": 67324,
+          "height": 6,
+          "lines": 26925
+        },
+        {
+          "pieces": 67325,
+          "height": 7,
+          "lines": 26925
+        },
+        {
+          "pieces": 67326,
+          "height": 3,
+          "lines": 26929
+        },
+        {
+          "pieces": 67327,
+          "height": 3,
+          "lines": 26929
+        },
+        {
+          "pieces": 67328,
+          "height": 3,
+          "lines": 26929
+        },
+        {
+          "pieces": 67329,
+          "height": 4,
+          "lines": 26929
+        },
+        {
+          "pieces": 67330,
+          "height": 4,
+          "lines": 26929
+        },
+        {
+          "pieces": 67331,
+          "height": 5,
+          "lines": 26929
+        },
+        {
+          "pieces": 67332,
+          "height": 5,
+          "lines": 26929
+        },
+        {
+          "pieces": 67333,
+          "height": 6,
+          "lines": 26929
+        },
+        {
+          "pieces": 67334,
+          "height": 6,
+          "lines": 26929
+        },
+        {
+          "pieces": 67335,
+          "height": 5,
+          "lines": 26930
+        },
+        {
+          "pieces": 67336,
+          "height": 5,
+          "lines": 26930
+        },
+        {
+          "pieces": 67337,
+          "height": 7,
+          "lines": 26930
+        },
+        {
+          "pieces": 67338,
+          "height": 7,
+          "lines": 26930
+        },
+        {
+          "pieces": 67339,
+          "height": 7,
+          "lines": 26930
+        },
+        {
+          "pieces": 67340,
+          "height": 9,
+          "lines": 26930
+        },
+        {
+          "pieces": 67341,
+          "height": 9,
+          "lines": 26930
+        },
+        {
+          "pieces": 67342,
+          "height": 9,
+          "lines": 26930
+        },
+        {
+          "pieces": 67343,
+          "height": 9,
+          "lines": 26930
+        },
+        {
+          "pieces": 67344,
+          "height": 9,
+          "lines": 26930
+        },
+        {
+          "pieces": 67345,
+          "height": 11,
+          "lines": 26930
+        },
+        {
+          "pieces": 67346,
+          "height": 7,
+          "lines": 26934
+        },
+        {
+          "pieces": 67347,
+          "height": 8,
+          "lines": 26934
+        },
+        {
+          "pieces": 67348,
+          "height": 8,
+          "lines": 26934
+        },
+        {
+          "pieces": 67349,
+          "height": 6,
+          "lines": 26936
+        },
+        {
+          "pieces": 67350,
+          "height": 6,
+          "lines": 26936
+        },
+        {
+          "pieces": 67351,
+          "height": 8,
+          "lines": 26936
+        },
+        {
+          "pieces": 67352,
+          "height": 6,
+          "lines": 26938
+        },
+        {
+          "pieces": 67353,
+          "height": 8,
+          "lines": 26938
+        },
+        {
+          "pieces": 67354,
+          "height": 8,
+          "lines": 26938
+        },
+        {
+          "pieces": 67355,
+          "height": 9,
+          "lines": 26938
+        },
+        {
+          "pieces": 67356,
+          "height": 9,
+          "lines": 26938
+        },
+        {
+          "pieces": 67357,
+          "height": 9,
+          "lines": 26938
+        },
+        {
+          "pieces": 67358,
+          "height": 9,
+          "lines": 26938
+        },
+        {
+          "pieces": 67359,
+          "height": 9,
+          "lines": 26938
+        },
+        {
+          "pieces": 67360,
+          "height": 9,
+          "lines": 26938
+        },
+        {
+          "pieces": 67361,
+          "height": 11,
+          "lines": 26938
+        },
+        {
+          "pieces": 67362,
+          "height": 11,
+          "lines": 26938
+        },
+        {
+          "pieces": 67363,
+          "height": 11,
+          "lines": 26938
+        },
+        {
+          "pieces": 67364,
+          "height": 13,
+          "lines": 26938
+        },
+        {
+          "pieces": 67365,
+          "height": 13,
+          "lines": 26938
+        },
+        {
+          "pieces": 67366,
+          "height": 11,
+          "lines": 26940
+        },
+        {
+          "pieces": 67367,
+          "height": 11,
+          "lines": 26940
+        },
+        {
+          "pieces": 67368,
+          "height": 12,
+          "lines": 26940
+        },
+        {
+          "pieces": 67369,
+          "height": 13,
+          "lines": 26940
+        },
+        {
+          "pieces": 67370,
+          "height": 13,
+          "lines": 26940
+        },
+        {
+          "pieces": 67371,
+          "height": 13,
+          "lines": 26940
+        },
+        {
+          "pieces": 67372,
+          "height": 15,
+          "lines": 26940
+        },
+        {
+          "pieces": 67373,
+          "height": 14,
+          "lines": 26941
+        },
+        {
+          "pieces": 67374,
+          "height": 16,
+          "lines": 26941
+        },
+        {
+          "pieces": 67375,
+          "height": 16,
+          "lines": 26941
+        },
+        {
+          "pieces": 67376,
+          "height": 15,
+          "lines": 26942
+        },
+        {
+          "pieces": 67377,
+          "height": 15,
+          "lines": 26942
+        },
+        {
+          "pieces": 67378,
+          "height": 15,
+          "lines": 26942
+        },
+        {
+          "pieces": 67379,
+          "height": 15,
+          "lines": 26942
+        },
+        {
+          "pieces": 67380,
+          "height": 15,
+          "lines": 26942
+        },
+        {
+          "pieces": 67381,
+          "height": 15,
+          "lines": 26942
+        },
+        {
+          "pieces": 67382,
+          "height": 13,
+          "lines": 26944
+        },
+        {
+          "pieces": 67383,
+          "height": 13,
+          "lines": 26944
+        },
+        {
+          "pieces": 67384,
+          "height": 14,
+          "lines": 26944
+        },
+        {
+          "pieces": 67385,
+          "height": 14,
+          "lines": 26944
+        },
+        {
+          "pieces": 67386,
+          "height": 14,
+          "lines": 26944
+        },
+        {
+          "pieces": 67387,
+          "height": 14,
+          "lines": 26944
+        },
+        {
+          "pieces": 67388,
+          "height": 15,
+          "lines": 26944
+        },
+        {
+          "pieces": 67389,
+          "height": 15,
+          "lines": 26944
+        },
+        {
+          "pieces": 67390,
+          "height": 16,
+          "lines": 26944
+        },
+        {
+          "pieces": 67391,
+          "height": 16,
+          "lines": 26944
+        },
+        {
+          "pieces": 67392,
+          "height": 14,
+          "lines": 26946
+        },
+        {
+          "pieces": 67393,
+          "height": 16,
+          "lines": 26946
+        },
+        {
+          "pieces": 67394,
+          "height": 17,
+          "lines": 26946
+        },
+        {
+          "pieces": 67395,
+          "height": 17,
+          "lines": 26946
+        },
+        {
+          "pieces": 67396,
+          "height": 17,
+          "lines": 26946
+        },
+        {
+          "pieces": 67397,
+          "height": 17,
+          "lines": 26946
+        },
+        {
+          "pieces": 67398,
+          "height": 18,
+          "lines": 26946
+        },
+        {
+          "pieces": 67399,
+          "height": 19,
+          "lines": 26946
+        },
+        {
+          "pieces": 67400,
+          "height": 18,
+          "lines": 26947
+        },
+        {
+          "pieces": 67401,
+          "height": 20,
+          "lines": 26947
+        },
+        {
+          "pieces": 67402,
+          "height": 20,
+          "lines": 26947
+        },
+        {
+          "pieces": 67403,
+          "height": 18,
+          "lines": 26949
+        },
+        {
+          "pieces": 67404,
+          "height": 18,
+          "lines": 26949
+        },
+        {
+          "pieces": 67405,
+          "height": 18,
+          "lines": 26949
+        },
+        {
+          "pieces": 67406,
+          "height": 18,
+          "lines": 26949
+        },
+        {
+          "pieces": 67407,
+          "height": 18,
+          "lines": 26949
+        },
+        {
+          "pieces": 67408,
+          "height": 20,
+          "lines": 26949
+        },
+        {
+          "pieces": 67409,
+          "height": 20,
+          "lines": 26949
+        },
+        {
+          "pieces": 67410,
+          "height": 20,
+          "lines": 26949
+        },
+        {
+          "pieces": 67411,
+          "height": 20,
+          "lines": 26949
+        },
+        {
+          "pieces": 67412,
+          "height": 20,
+          "lines": 26949
+        },
+        {
+          "pieces": 67413,
+          "height": 20,
+          "lines": 26949
+        },
+        {
+          "pieces": 67414,
+          "height": 20,
+          "lines": 26949
+        }
+      ],
+      "branches": {
+        "lookahead_e": {
+          "pieces": 128,
+          "game_over": true,
+          "score": 13737700,
+          "final_height": 20,
+          "final_holes": 20,
+          "bc_steps": 0,
+          "switches": [],
+          "common_score": 13737700
+        },
+        "bc": {
+          "pieces": 512,
+          "game_over": false,
+          "score": 57282900,
+          "final_height": 3,
+          "final_holes": 2,
+          "bc_steps": 512,
+          "switches": [
+            {
+              "pieces": 67286,
+              "height": 2,
+              "use_bc": true
+            }
+          ],
+          "common_score": 14549500
+        },
+        "recovery": {
+          "pieces": 512,
+          "game_over": false,
+          "score": 65659200,
+          "final_height": 2,
+          "final_holes": 0,
+          "bc_steps": 14,
+          "switches": [
+            {
+              "pieces": 67345,
+              "height": 11,
+              "use_bc": true
+            },
+            {
+              "pieces": 67359,
+              "height": 4,
+              "use_bc": false
+            }
+          ],
+          "common_score": 16973900
+        }
+      }
+    },
+    {
+      "seed": 3102862007,
+      "start_pieces": 785822,
+      "death_pieces": 785950,
+      "common_pieces": 128,
+      "final_height": 20,
+      "final_holes": 35,
+      "lines_in_final_10": 0,
+      "trajectory": [
+        {
+          "pieces": 785823,
+          "height": 2,
+          "lines": 314328
+        },
+        {
+          "pieces": 785824,
+          "height": 3,
+          "lines": 314328
+        },
+        {
+          "pieces": 785825,
+          "height": 2,
+          "lines": 314329
+        },
+        {
+          "pieces": 785826,
+          "height": 3,
+          "lines": 314329
+        },
+        {
+          "pieces": 785827,
+          "height": 3,
+          "lines": 314329
+        },
+        {
+          "pieces": 785828,
+          "height": 3,
+          "lines": 314329
+        },
+        {
+          "pieces": 785829,
+          "height": 4,
+          "lines": 314329
+        },
+        {
+          "pieces": 785830,
+          "height": 4,
+          "lines": 314329
+        },
+        {
+          "pieces": 785831,
+          "height": 4,
+          "lines": 314330
+        },
+        {
+          "pieces": 785832,
+          "height": 4,
+          "lines": 314330
+        },
+        {
+          "pieces": 785833,
+          "height": 3,
+          "lines": 314331
+        },
+        {
+          "pieces": 785834,
+          "height": 2,
+          "lines": 314333
+        },
+        {
+          "pieces": 785835,
+          "height": 2,
+          "lines": 314333
+        },
+        {
+          "pieces": 785836,
+          "height": 2,
+          "lines": 314333
+        },
+        {
+          "pieces": 785837,
+          "height": 2,
+          "lines": 314334
+        },
+        {
+          "pieces": 785838,
+          "height": 4,
+          "lines": 314334
+        },
+        {
+          "pieces": 785839,
+          "height": 4,
+          "lines": 314334
+        },
+        {
+          "pieces": 785840,
+          "height": 4,
+          "lines": 314334
+        },
+        {
+          "pieces": 785841,
+          "height": 3,
+          "lines": 314335
+        },
+        {
+          "pieces": 785842,
+          "height": 3,
+          "lines": 314335
+        },
+        {
+          "pieces": 785843,
+          "height": 2,
+          "lines": 314336
+        },
+        {
+          "pieces": 785844,
+          "height": 3,
+          "lines": 314336
+        },
+        {
+          "pieces": 785845,
+          "height": 2,
+          "lines": 314337
+        },
+        {
+          "pieces": 785846,
+          "height": 3,
+          "lines": 314337
+        },
+        {
+          "pieces": 785847,
+          "height": 3,
+          "lines": 314337
+        },
+        {
+          "pieces": 785848,
+          "height": 4,
+          "lines": 314337
+        },
+        {
+          "pieces": 785849,
+          "height": 5,
+          "lines": 314337
+        },
+        {
+          "pieces": 785850,
+          "height": 6,
+          "lines": 314337
+        },
+        {
+          "pieces": 785851,
+          "height": 6,
+          "lines": 314337
+        },
+        {
+          "pieces": 785852,
+          "height": 5,
+          "lines": 314338
+        },
+        {
+          "pieces": 785853,
+          "height": 5,
+          "lines": 314338
+        },
+        {
+          "pieces": 785854,
+          "height": 5,
+          "lines": 314338
+        },
+        {
+          "pieces": 785855,
+          "height": 6,
+          "lines": 314338
+        },
+        {
+          "pieces": 785856,
+          "height": 6,
+          "lines": 314338
+        },
+        {
+          "pieces": 785857,
+          "height": 6,
+          "lines": 314338
+        },
+        {
+          "pieces": 785858,
+          "height": 7,
+          "lines": 314338
+        },
+        {
+          "pieces": 785859,
+          "height": 7,
+          "lines": 314338
+        },
+        {
+          "pieces": 785860,
+          "height": 8,
+          "lines": 314338
+        },
+        {
+          "pieces": 785861,
+          "height": 9,
+          "lines": 314338
+        },
+        {
+          "pieces": 785862,
+          "height": 11,
+          "lines": 314338
+        },
+        {
+          "pieces": 785863,
+          "height": 11,
+          "lines": 314338
+        },
+        {
+          "pieces": 785864,
+          "height": 11,
+          "lines": 314338
+        },
+        {
+          "pieces": 785865,
+          "height": 7,
+          "lines": 314342
+        },
+        {
+          "pieces": 785866,
+          "height": 7,
+          "lines": 314342
+        },
+        {
+          "pieces": 785867,
+          "height": 8,
+          "lines": 314342
+        },
+        {
+          "pieces": 785868,
+          "height": 9,
+          "lines": 314342
+        },
+        {
+          "pieces": 785869,
+          "height": 9,
+          "lines": 314342
+        },
+        {
+          "pieces": 785870,
+          "height": 9,
+          "lines": 314342
+        },
+        {
+          "pieces": 785871,
+          "height": 5,
+          "lines": 314346
+        },
+        {
+          "pieces": 785872,
+          "height": 5,
+          "lines": 314346
+        },
+        {
+          "pieces": 785873,
+          "height": 6,
+          "lines": 314346
+        },
+        {
+          "pieces": 785874,
+          "height": 6,
+          "lines": 314346
+        },
+        {
+          "pieces": 785875,
+          "height": 6,
+          "lines": 314346
+        },
+        {
+          "pieces": 785876,
+          "height": 6,
+          "lines": 314346
+        },
+        {
+          "pieces": 785877,
+          "height": 6,
+          "lines": 314346
+        },
+        {
+          "pieces": 785878,
+          "height": 8,
+          "lines": 314346
+        },
+        {
+          "pieces": 785879,
+          "height": 8,
+          "lines": 314346
+        },
+        {
+          "pieces": 785880,
+          "height": 8,
+          "lines": 314346
+        },
+        {
+          "pieces": 785881,
+          "height": 9,
+          "lines": 314346
+        },
+        {
+          "pieces": 785882,
+          "height": 10,
+          "lines": 314346
+        },
+        {
+          "pieces": 785883,
+          "height": 10,
+          "lines": 314346
+        },
+        {
+          "pieces": 785884,
+          "height": 8,
+          "lines": 314348
+        },
+        {
+          "pieces": 785885,
+          "height": 9,
+          "lines": 314348
+        },
+        {
+          "pieces": 785886,
+          "height": 10,
+          "lines": 314348
+        },
+        {
+          "pieces": 785887,
+          "height": 10,
+          "lines": 314348
+        },
+        {
+          "pieces": 785888,
+          "height": 11,
+          "lines": 314348
+        },
+        {
+          "pieces": 785889,
+          "height": 11,
+          "lines": 314348
+        },
+        {
+          "pieces": 785890,
+          "height": 12,
+          "lines": 314348
+        },
+        {
+          "pieces": 785891,
+          "height": 12,
+          "lines": 314348
+        },
+        {
+          "pieces": 785892,
+          "height": 12,
+          "lines": 314348
+        },
+        {
+          "pieces": 785893,
+          "height": 12,
+          "lines": 314348
+        },
+        {
+          "pieces": 785894,
+          "height": 10,
+          "lines": 314350
+        },
+        {
+          "pieces": 785895,
+          "height": 10,
+          "lines": 314350
+        },
+        {
+          "pieces": 785896,
+          "height": 12,
+          "lines": 314350
+        },
+        {
+          "pieces": 785897,
+          "height": 12,
+          "lines": 314350
+        },
+        {
+          "pieces": 785898,
+          "height": 13,
+          "lines": 314350
+        },
+        {
+          "pieces": 785899,
+          "height": 13,
+          "lines": 314350
+        },
+        {
+          "pieces": 785900,
+          "height": 15,
+          "lines": 314350
+        },
+        {
+          "pieces": 785901,
+          "height": 15,
+          "lines": 314350
+        },
+        {
+          "pieces": 785902,
+          "height": 13,
+          "lines": 314352
+        },
+        {
+          "pieces": 785903,
+          "height": 13,
+          "lines": 314352
+        },
+        {
+          "pieces": 785904,
+          "height": 13,
+          "lines": 314352
+        },
+        {
+          "pieces": 785905,
+          "height": 13,
+          "lines": 314352
+        },
+        {
+          "pieces": 785906,
+          "height": 13,
+          "lines": 314352
+        },
+        {
+          "pieces": 785907,
+          "height": 14,
+          "lines": 314352
+        },
+        {
+          "pieces": 785908,
+          "height": 15,
+          "lines": 314352
+        },
+        {
+          "pieces": 785909,
+          "height": 15,
+          "lines": 314352
+        },
+        {
+          "pieces": 785910,
+          "height": 13,
+          "lines": 314354
+        },
+        {
+          "pieces": 785911,
+          "height": 13,
+          "lines": 314354
+        },
+        {
+          "pieces": 785912,
+          "height": 14,
+          "lines": 314354
+        },
+        {
+          "pieces": 785913,
+          "height": 14,
+          "lines": 314354
+        },
+        {
+          "pieces": 785914,
+          "height": 15,
+          "lines": 314354
+        },
+        {
+          "pieces": 785915,
+          "height": 13,
+          "lines": 314356
+        },
+        {
+          "pieces": 785916,
+          "height": 15,
+          "lines": 314356
+        },
+        {
+          "pieces": 785917,
+          "height": 15,
+          "lines": 314356
+        },
+        {
+          "pieces": 785918,
+          "height": 15,
+          "lines": 314356
+        },
+        {
+          "pieces": 785919,
+          "height": 15,
+          "lines": 314356
+        },
+        {
+          "pieces": 785920,
+          "height": 16,
+          "lines": 314356
+        },
+        {
+          "pieces": 785921,
+          "height": 16,
+          "lines": 314356
+        },
+        {
+          "pieces": 785922,
+          "height": 14,
+          "lines": 314358
+        },
+        {
+          "pieces": 785923,
+          "height": 15,
+          "lines": 314358
+        },
+        {
+          "pieces": 785924,
+          "height": 17,
+          "lines": 314358
+        },
+        {
+          "pieces": 785925,
+          "height": 17,
+          "lines": 314358
+        },
+        {
+          "pieces": 785926,
+          "height": 17,
+          "lines": 314358
+        },
+        {
+          "pieces": 785927,
+          "height": 18,
+          "lines": 314358
+        },
+        {
+          "pieces": 785928,
+          "height": 19,
+          "lines": 314358
+        },
+        {
+          "pieces": 785929,
+          "height": 20,
+          "lines": 314358
+        },
+        {
+          "pieces": 785930,
+          "height": 20,
+          "lines": 314358
+        },
+        {
+          "pieces": 785931,
+          "height": 18,
+          "lines": 314360
+        },
+        {
+          "pieces": 785932,
+          "height": 18,
+          "lines": 314360
+        },
+        {
+          "pieces": 785933,
+          "height": 18,
+          "lines": 314360
+        },
+        {
+          "pieces": 785934,
+          "height": 18,
+          "lines": 314360
+        },
+        {
+          "pieces": 785935,
+          "height": 19,
+          "lines": 314360
+        },
+        {
+          "pieces": 785936,
+          "height": 20,
+          "lines": 314360
+        },
+        {
+          "pieces": 785937,
+          "height": 18,
+          "lines": 314362
+        },
+        {
+          "pieces": 785938,
+          "height": 18,
+          "lines": 314362
+        },
+        {
+          "pieces": 785939,
+          "height": 19,
+          "lines": 314362
+        },
+        {
+          "pieces": 785940,
+          "height": 20,
+          "lines": 314362
+        },
+        {
+          "pieces": 785941,
+          "height": 20,
+          "lines": 314362
+        },
+        {
+          "pieces": 785942,
+          "height": 20,
+          "lines": 314362
+        },
+        {
+          "pieces": 785943,
+          "height": 20,
+          "lines": 314362
+        },
+        {
+          "pieces": 785944,
+          "height": 20,
+          "lines": 314362
+        },
+        {
+          "pieces": 785945,
+          "height": 20,
+          "lines": 314362
+        },
+        {
+          "pieces": 785946,
+          "height": 20,
+          "lines": 314362
+        },
+        {
+          "pieces": 785947,
+          "height": 20,
+          "lines": 314362
+        },
+        {
+          "pieces": 785948,
+          "height": 20,
+          "lines": 314362
+        },
+        {
+          "pieces": 785949,
+          "height": 20,
+          "lines": 314362
+        },
+        {
+          "pieces": 785950,
+          "height": 20,
+          "lines": 314362
+        }
+      ],
+      "branches": {
+        "lookahead_e": {
+          "pieces": 128,
+          "game_over": true,
+          "score": 163461800,
+          "final_height": 20,
+          "final_holes": 35,
+          "bc_steps": 0,
+          "switches": [],
+          "common_score": 163461800
+        },
+        "bc": {
+          "pieces": 512,
+          "game_over": false,
+          "score": 669746400,
+          "final_height": 2,
+          "final_holes": 0,
+          "bc_steps": 512,
+          "switches": [
+            {
+              "pieces": 785822,
+              "height": 3,
+              "use_bc": true
+            }
+          ],
+          "common_score": 166609300
+        },
+        "recovery": {
+          "pieces": 512,
+          "game_over": false,
+          "score": 811229000,
+          "final_height": 3,
+          "final_holes": 0,
+          "bc_steps": 8,
+          "switches": [
+            {
+              "pieces": 785862,
+              "height": 11,
+              "use_bc": true
+            },
+            {
+              "pieces": 785870,
+              "height": 4,
+              "use_bc": false
+            }
+          ],
+          "common_score": 216905600
+        }
+      }
+    },
+    {
+      "seed": 3102862013,
+      "start_pieces": 737524,
+      "death_pieces": 737652,
+      "common_pieces": 128,
+      "final_height": 20,
+      "final_holes": 9,
+      "lines_in_final_10": 2,
+      "trajectory": [
+        {
+          "pieces": 737525,
+          "height": 3,
+          "lines": 295008
+        },
+        {
+          "pieces": 737526,
+          "height": 2,
+          "lines": 295009
+        },
+        {
+          "pieces": 737527,
+          "height": 1,
+          "lines": 295010
+        },
+        {
+          "pieces": 737528,
+          "height": 2,
+          "lines": 295010
+        },
+        {
+          "pieces": 737529,
+          "height": 2,
+          "lines": 295011
+        },
+        {
+          "pieces": 737530,
+          "height": 3,
+          "lines": 295011
+        },
+        {
+          "pieces": 737531,
+          "height": 3,
+          "lines": 295011
+        },
+        {
+          "pieces": 737532,
+          "height": 3,
+          "lines": 295012
+        },
+        {
+          "pieces": 737533,
+          "height": 3,
+          "lines": 295012
+        },
+        {
+          "pieces": 737534,
+          "height": 3,
+          "lines": 295012
+        },
+        {
+          "pieces": 737535,
+          "height": 2,
+          "lines": 295013
+        },
+        {
+          "pieces": 737536,
+          "height": 3,
+          "lines": 295013
+        },
+        {
+          "pieces": 737537,
+          "height": 2,
+          "lines": 295014
+        },
+        {
+          "pieces": 737538,
+          "height": 2,
+          "lines": 295014
+        },
+        {
+          "pieces": 737539,
+          "height": 3,
+          "lines": 295014
+        },
+        {
+          "pieces": 737540,
+          "height": 3,
+          "lines": 295015
+        },
+        {
+          "pieces": 737541,
+          "height": 3,
+          "lines": 295015
+        },
+        {
+          "pieces": 737542,
+          "height": 2,
+          "lines": 295016
+        },
+        {
+          "pieces": 737543,
+          "height": 2,
+          "lines": 295016
+        },
+        {
+          "pieces": 737544,
+          "height": 2,
+          "lines": 295017
+        },
+        {
+          "pieces": 737545,
+          "height": 3,
+          "lines": 295017
+        },
+        {
+          "pieces": 737546,
+          "height": 3,
+          "lines": 295017
+        },
+        {
+          "pieces": 737547,
+          "height": 4,
+          "lines": 295017
+        },
+        {
+          "pieces": 737548,
+          "height": 3,
+          "lines": 295018
+        },
+        {
+          "pieces": 737549,
+          "height": 4,
+          "lines": 295018
+        },
+        {
+          "pieces": 737550,
+          "height": 3,
+          "lines": 295019
+        },
+        {
+          "pieces": 737551,
+          "height": 3,
+          "lines": 295019
+        },
+        {
+          "pieces": 737552,
+          "height": 2,
+          "lines": 295020
+        },
+        {
+          "pieces": 737553,
+          "height": 2,
+          "lines": 295020
+        },
+        {
+          "pieces": 737554,
+          "height": 3,
+          "lines": 295020
+        },
+        {
+          "pieces": 737555,
+          "height": 3,
+          "lines": 295020
+        },
+        {
+          "pieces": 737556,
+          "height": 2,
+          "lines": 295021
+        },
+        {
+          "pieces": 737557,
+          "height": 4,
+          "lines": 295021
+        },
+        {
+          "pieces": 737558,
+          "height": 3,
+          "lines": 295022
+        },
+        {
+          "pieces": 737559,
+          "height": 3,
+          "lines": 295022
+        },
+        {
+          "pieces": 737560,
+          "height": 2,
+          "lines": 295023
+        },
+        {
+          "pieces": 737561,
+          "height": 2,
+          "lines": 295023
+        },
+        {
+          "pieces": 737562,
+          "height": 1,
+          "lines": 295024
+        },
+        {
+          "pieces": 737563,
+          "height": 2,
+          "lines": 295024
+        },
+        {
+          "pieces": 737564,
+          "height": 3,
+          "lines": 295024
+        },
+        {
+          "pieces": 737565,
+          "height": 3,
+          "lines": 295024
+        },
+        {
+          "pieces": 737566,
+          "height": 1,
+          "lines": 295026
+        },
+        {
+          "pieces": 737567,
+          "height": 1,
+          "lines": 295026
+        },
+        {
+          "pieces": 737568,
+          "height": 2,
+          "lines": 295026
+        },
+        {
+          "pieces": 737569,
+          "height": 3,
+          "lines": 295026
+        },
+        {
+          "pieces": 737570,
+          "height": 4,
+          "lines": 295026
+        },
+        {
+          "pieces": 737571,
+          "height": 4,
+          "lines": 295026
+        },
+        {
+          "pieces": 737572,
+          "height": 3,
+          "lines": 295027
+        },
+        {
+          "pieces": 737573,
+          "height": 3,
+          "lines": 295027
+        },
+        {
+          "pieces": 737574,
+          "height": 3,
+          "lines": 295027
+        },
+        {
+          "pieces": 737575,
+          "height": 4,
+          "lines": 295027
+        },
+        {
+          "pieces": 737576,
+          "height": 5,
+          "lines": 295027
+        },
+        {
+          "pieces": 737577,
+          "height": 5,
+          "lines": 295027
+        },
+        {
+          "pieces": 737578,
+          "height": 6,
+          "lines": 295027
+        },
+        {
+          "pieces": 737579,
+          "height": 6,
+          "lines": 295027
+        },
+        {
+          "pieces": 737580,
+          "height": 6,
+          "lines": 295027
+        },
+        {
+          "pieces": 737581,
+          "height": 7,
+          "lines": 295027
+        },
+        {
+          "pieces": 737582,
+          "height": 9,
+          "lines": 295027
+        },
+        {
+          "pieces": 737583,
+          "height": 6,
+          "lines": 295030
+        },
+        {
+          "pieces": 737584,
+          "height": 8,
+          "lines": 295030
+        },
+        {
+          "pieces": 737585,
+          "height": 8,
+          "lines": 295030
+        },
+        {
+          "pieces": 737586,
+          "height": 8,
+          "lines": 295030
+        },
+        {
+          "pieces": 737587,
+          "height": 8,
+          "lines": 295030
+        },
+        {
+          "pieces": 737588,
+          "height": 8,
+          "lines": 295030
+        },
+        {
+          "pieces": 737589,
+          "height": 8,
+          "lines": 295030
+        },
+        {
+          "pieces": 737590,
+          "height": 8,
+          "lines": 295030
+        },
+        {
+          "pieces": 737591,
+          "height": 8,
+          "lines": 295030
+        },
+        {
+          "pieces": 737592,
+          "height": 9,
+          "lines": 295030
+        },
+        {
+          "pieces": 737593,
+          "height": 10,
+          "lines": 295030
+        },
+        {
+          "pieces": 737594,
+          "height": 11,
+          "lines": 295030
+        },
+        {
+          "pieces": 737595,
+          "height": 11,
+          "lines": 295030
+        },
+        {
+          "pieces": 737596,
+          "height": 11,
+          "lines": 295030
+        },
+        {
+          "pieces": 737597,
+          "height": 7,
+          "lines": 295034
+        },
+        {
+          "pieces": 737598,
+          "height": 8,
+          "lines": 295034
+        },
+        {
+          "pieces": 737599,
+          "height": 9,
+          "lines": 295034
+        },
+        {
+          "pieces": 737600,
+          "height": 11,
+          "lines": 295034
+        },
+        {
+          "pieces": 737601,
+          "height": 11,
+          "lines": 295034
+        },
+        {
+          "pieces": 737602,
+          "height": 11,
+          "lines": 295034
+        },
+        {
+          "pieces": 737603,
+          "height": 11,
+          "lines": 295034
+        },
+        {
+          "pieces": 737604,
+          "height": 11,
+          "lines": 295034
+        },
+        {
+          "pieces": 737605,
+          "height": 13,
+          "lines": 295034
+        },
+        {
+          "pieces": 737606,
+          "height": 13,
+          "lines": 295034
+        },
+        {
+          "pieces": 737607,
+          "height": 13,
+          "lines": 295034
+        },
+        {
+          "pieces": 737608,
+          "height": 12,
+          "lines": 295035
+        },
+        {
+          "pieces": 737609,
+          "height": 12,
+          "lines": 295035
+        },
+        {
+          "pieces": 737610,
+          "height": 12,
+          "lines": 295035
+        },
+        {
+          "pieces": 737611,
+          "height": 12,
+          "lines": 295035
+        },
+        {
+          "pieces": 737612,
+          "height": 13,
+          "lines": 295035
+        },
+        {
+          "pieces": 737613,
+          "height": 14,
+          "lines": 295035
+        },
+        {
+          "pieces": 737614,
+          "height": 11,
+          "lines": 295038
+        },
+        {
+          "pieces": 737615,
+          "height": 11,
+          "lines": 295038
+        },
+        {
+          "pieces": 737616,
+          "height": 12,
+          "lines": 295038
+        },
+        {
+          "pieces": 737617,
+          "height": 13,
+          "lines": 295038
+        },
+        {
+          "pieces": 737618,
+          "height": 14,
+          "lines": 295038
+        },
+        {
+          "pieces": 737619,
+          "height": 15,
+          "lines": 295038
+        },
+        {
+          "pieces": 737620,
+          "height": 14,
+          "lines": 295039
+        },
+        {
+          "pieces": 737621,
+          "height": 14,
+          "lines": 295039
+        },
+        {
+          "pieces": 737622,
+          "height": 15,
+          "lines": 295039
+        },
+        {
+          "pieces": 737623,
+          "height": 15,
+          "lines": 295039
+        },
+        {
+          "pieces": 737624,
+          "height": 15,
+          "lines": 295039
+        },
+        {
+          "pieces": 737625,
+          "height": 15,
+          "lines": 295039
+        },
+        {
+          "pieces": 737626,
+          "height": 15,
+          "lines": 295039
+        },
+        {
+          "pieces": 737627,
+          "height": 16,
+          "lines": 295039
+        },
+        {
+          "pieces": 737628,
+          "height": 13,
+          "lines": 295042
+        },
+        {
+          "pieces": 737629,
+          "height": 13,
+          "lines": 295042
+        },
+        {
+          "pieces": 737630,
+          "height": 13,
+          "lines": 295042
+        },
+        {
+          "pieces": 737631,
+          "height": 15,
+          "lines": 295042
+        },
+        {
+          "pieces": 737632,
+          "height": 15,
+          "lines": 295042
+        },
+        {
+          "pieces": 737633,
+          "height": 15,
+          "lines": 295042
+        },
+        {
+          "pieces": 737634,
+          "height": 16,
+          "lines": 295042
+        },
+        {
+          "pieces": 737635,
+          "height": 17,
+          "lines": 295042
+        },
+        {
+          "pieces": 737636,
+          "height": 17,
+          "lines": 295042
+        },
+        {
+          "pieces": 737637,
+          "height": 16,
+          "lines": 295043
+        },
+        {
+          "pieces": 737638,
+          "height": 16,
+          "lines": 295043
+        },
+        {
+          "pieces": 737639,
+          "height": 17,
+          "lines": 295043
+        },
+        {
+          "pieces": 737640,
+          "height": 18,
+          "lines": 295043
+        },
+        {
+          "pieces": 737641,
+          "height": 19,
+          "lines": 295043
+        },
+        {
+          "pieces": 737642,
+          "height": 20,
+          "lines": 295043
+        },
+        {
+          "pieces": 737643,
+          "height": 18,
+          "lines": 295045
+        },
+        {
+          "pieces": 737644,
+          "height": 18,
+          "lines": 295045
+        },
+        {
+          "pieces": 737645,
+          "height": 18,
+          "lines": 295045
+        },
+        {
+          "pieces": 737646,
+          "height": 20,
+          "lines": 295045
+        },
+        {
+          "pieces": 737647,
+          "height": 20,
+          "lines": 295045
+        },
+        {
+          "pieces": 737648,
+          "height": 20,
+          "lines": 295045
+        },
+        {
+          "pieces": 737649,
+          "height": 20,
+          "lines": 295045
+        },
+        {
+          "pieces": 737650,
+          "height": 20,
+          "lines": 295045
+        },
+        {
+          "pieces": 737651,
+          "height": 20,
+          "lines": 295045
+        },
+        {
+          "pieces": 737652,
+          "height": 20,
+          "lines": 295045
+        }
+      ],
+      "branches": {
+        "lookahead_e": {
+          "pieces": 128,
+          "game_over": true,
+          "score": 144566100,
+          "final_height": 20,
+          "final_holes": 9,
+          "bc_steps": 0,
+          "switches": [],
+          "common_score": 144566100
+        },
+        "bc": {
+          "pieces": 512,
+          "game_over": false,
+          "score": 643348600,
+          "final_height": 2,
+          "final_holes": 0,
+          "bc_steps": 512,
+          "switches": [
+            {
+              "pieces": 737524,
+              "height": 3,
+              "use_bc": true
+            }
+          ],
+          "common_score": 159321000
+        },
+        "recovery": {
+          "pieces": 512,
+          "game_over": false,
+          "score": 696467800,
+          "final_height": 3,
+          "final_holes": 0,
+          "bc_steps": 16,
+          "switches": [
+            {
+              "pieces": 737593,
+              "height": 10,
+              "use_bc": true
+            },
+            {
+              "pieces": 737609,
+              "height": 4,
+              "use_bc": false
+            }
+          ],
+          "common_score": 177022500
+        }
+      }
+    }
+  ],
+  "scope": "Selected archived losses with identical starting board and RNG. The finite replay horizon does not measure independent full-game survival."
+}
