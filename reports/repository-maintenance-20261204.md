@@ -8,10 +8,13 @@
 
 ## About 与仓库级设置
 
-拟用描述为 “Reproducible Tetris AI benchmark with a browser rules reference, Gymnasium environment, and seeded evaluations of search and reinforcement learning agents.” Topics 为 `tetris`、`benchmark`、`reinforcement-learning`、`gymnasium`、`behavior-cloning`、`heuristic-search`。仓库暂无可确认的公开演示主页。
+已填写描述 “Reproducible Tetris AI benchmark with a browser rules reference, Gymnasium environment, and seeded evaluations of search and reinforcement learning agents.” Topics 为 `tetris`、`benchmark`、`reinforcement-learning`、`gymnasium`、`behavior-cloning`、`heuristic-search`。仓库暂无可确认的公开演示主页，About 的 Website 字段留空。
 
-About、Actions 默认工作流权限和私密漏洞报告由 GitHub 仓库管理员设置。本次检查所用的 GitHub 连接器提供仓库读取和 Git 操作，仓库级设置尚待管理员登录后核对与更新。
+- Actions 已开启仓库级完整提交 SHA 固定要求。默认 `GITHUB_TOKEN` 原为只读，GitHub Actions 审批 PR 的权限原为关闭，本次读回确认两项设置。
+- 私密漏洞报告、Dependabot 依赖漏洞告警和安全更新已开启。Secret Scanning 和 Push Protection 原已开启，本次读回确认。
 
-## 本地验证
+## 验证
 
 Node.js 24.18.0 的 68 项网页测试通过。Python 3.12.3 的 6 项一致性测试通过，其中逐步校验覆盖 29 个场景、273 个快照。静态首页及其 6 个资源均返回 HTTP 200。Actionlint 1.7.12 和本次 Markdown 相对链接检查通过。
+
+从提交 `eafa0f9` 的干净检出复跑了同一组测试。该提交在 [GitHub 托管 runner 的首轮 CI](https://github.com/u-wyh/tetris-ai-benchmark/actions/runs/47254540370) 通过。
