@@ -18,3 +18,24 @@
 Node.js 24.18.0 的 68 项网页测试通过。Python 3.12.3 的 6 项一致性测试通过，其中逐步校验覆盖 29 个场景、273 个快照。静态首页及其 6 个资源均返回 HTTP 200。Actionlint 1.7.12 和本次 Markdown 相对链接检查通过。
 
 从提交 `eafa0f9` 的干净检出复跑了同一组测试。该提交在 [GitHub 托管 runner 的首轮 CI](https://github.com/u-wyh/tetris-ai-benchmark/actions/runs/47254540370) 通过。
+
+## 远端分支清单
+
+2026-12-04T11:10:37+08:00 核对 GitHub 远端，分支数为 17。默认分支是 `main`，当前研发分支是 `codex/hardware-safe-autonomy`。第 17 条分支由 Dependabot 安全更新创建，关联 [PR #1](https://github.com/u-wyh/tetris-ai-benchmark/pull/1)。该 PR 是当时唯一的开放 PR。下表是其余 14 条历史分支的提交 SHA，可用于按提交恢复分支。11 条历史分支已被另一个分支完整包含，3 条分支含有独有提交。
+
+| 分支 | 提交 SHA | 包含此提交的分支 |
+| --- | --- | --- |
+| `codex/balanced-ppo-reward` | `4e78bdf87d9fd76eb8bb7c6eacaf0d904ac6edfb` | `codex/hardware-safe-autonomy` |
+| `research/autonomous-rl` | `4e78bdf87d9fd76eb8bb7c6eacaf0d904ac6edfb` | `codex/hardware-safe-autonomy` |
+| `codex/bc-recovery-sequence` | `7f967423178173e6c04666486cca6c2480a27354` | `codex/lookahead-long-validation` |
+| `codex/bc-score-rl` | `09a2b8c6a442710085b38360420f636d75c9b4fc` | `codex/lookahead-long-validation` |
+| `codex/bc-sequence-safety` | `231b018231fd6ef2fba293089de2c087009ca66d` | `codex/lookahead-long-validation` |
+| `codex/bc-sequence-transfer` | `75b82888bd77095e25ac4ea238aae7658805a328` | `codex/lookahead-long-validation` |
+| `codex/lookahead-ablation` | `fe134e29f3b9da6a51cef9b98213a9662ef42900` | `codex/lookahead-long-validation` |
+| `codex/model-based-planning` | `a3bfc0276f338b3af8978c73bba86f8ef3129e69` | `codex/lookahead-long-validation` |
+| `codex/ppo-branch-throughput` | `5e7483b31c6b7208261fe3495ec25709282bd304` | `codex/lookahead-long-validation` |
+| `codex/ppo-transition-cf` | `6fa0214980e424f51fce5d7f7323479f9c88b752` | `codex/lookahead-long-validation` |
+| `codex/public-lookahead-web` | `9cc78115e0f745140db9fc2360f8b0b564510b4d` | `codex/lookahead-long-validation` |
+| `codex/legal-placement-collision-cache` | `4917c6767abf4be1c5ff0d77babac76fd024e070` | 分支有独有提交，需要保留引用 |
+| `codex/lookahead-long-validation` | `6ff47101d08778ebb8621dd8def23f949da7d557` | 分支有独有提交，需要保留引用 |
+| `codex/ppo-counterfactual-resume-identity` | `8f51b7b35a6ef159b4b3256ccab03f4204513415` | 分支有独有提交，需要保留引用 |
