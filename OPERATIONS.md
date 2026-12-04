@@ -244,3 +244,5 @@
 - 2026-10-20 12:57 +0800｜网页长局端到端队列完成：PPO/BC/B12 各最多 10K 与 BC 最多 100K；逐 500 块 SHA256 原子快照和完整状态对照通过，Python/Parity/JS 回归日志通过，结论见 `reports/experiments/web_longrun_validation.md`，证据位于 `runs/web_longrun_validation/`。
 - 2026-10-20 14:06 +0800：执行 v1.0.0 发布检查：本地 `main` 与 `origin/main` 均为 `ab21d69`，本地和远端无 `v1.0.0` 标签；两份冻结模型 SHA256 与 `training/evaluation/hybrid_queue.py` 一致，`verify_models()` 通过；8080 静态页和 Tailscale 8081 `/api/health` 返回正常。Python 定向 6 项、Parity 6 项、JS 68 项通过。其他任务未提交文件未触碰；发布说明记录了独立备份未核验。证据：`reports/releases/v1.0.0.md`、本次 Git 提交。
 - 2026-10-20 14:09 +0800：扩大 Python 回归发现历史 V2 Hold 配置代码哈希与当前实现不符，`tests/test_candidate_vs_v2_hold.py` 两项失败；全量测试中止时 64 通过、1 跳过。发布相关定向 Python 28 项另行通过。未修改历史配置、规则或权重；暂缓创建 `v1.0.0` 标签。证据：`reports/releases/v1.0.0.md`。
+
+- 2026-12-04T11:21:08+08:00：按用户要求将 GitHub About 改为中文并从 GitHub 读回确认。将首页、复现手册、CI 和安全政策移植到 `main`；研究资料引用 `12140ad` 中的固定版本。证据：`reports/repository-maintenance-20261204.md`。
