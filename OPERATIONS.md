@@ -4048,3 +4048,5 @@
 - 2026-12-04T10:49:13+08:00：整理仓库首页、复现手册和实验索引，新增只读规则一致性 CI、Actions 更新配置和漏洞报告说明。68 项网页测试与 6 项规则一致性测试通过，Actionlint、49 个相对链接及本地网页资源检查通过。证据：`reports/repository-maintenance-20261204.md`、`.github/workflows/ci.yml`。
 
 - 2026-12-04T11:01:13+08:00：GitHub 仓库整理的 `eafa0f9` 已推送，托管 CI 通过。已填写 About 与 Topics，启用 Actions 完整 SHA 固定要求、私密漏洞报告、Dependabot 告警和安全更新。GitHub API 读回确认，并注销临时 CLI 会话。证据：`reports/repository-maintenance-20261204.md` 与 GitHub Actions run `47254540370`。
+
+- 2026-12-04T11:17:19+08:00：经用户确认，创建 3 个归档标签并原子删除 14 条历史远端分支。GitHub 读回确认剩余 3 条分支，全部 14 个旧分支末端提交均仍可从远端引用到达。证据：`reports/repository-maintenance-20261204.md` 的分支清理结果。

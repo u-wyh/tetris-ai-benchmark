@@ -39,3 +39,15 @@ Node.js 24.18.0 的 68 项网页测试通过。Python 3.12.3 的 6 项一致性�
 | `codex/legal-placement-collision-cache` | `4917c6767abf4be1c5ff0d77babac76fd024e070` | 分支有独有提交，需要保留引用 |
 | `codex/lookahead-long-validation` | `6ff47101d08778ebb8621dd8def23f949da7d557` | 分支有独有提交，需要保留引用 |
 | `codex/ppo-counterfactual-resume-identity` | `8f51b7b35a6ef159b4b3256ccab03f4204513415` | 分支有独有提交，需要保留引用 |
+
+## 分支清理结果
+
+2026-12-04T11:17:19+08:00 经确认执行一次原子推送，创建以下三个归档标签并删除清单中的 14 条历史远端分支。
+
+| 归档标签 | 提交 SHA |
+| --- | --- |
+| `archive/legal-placement-collision-cache` | `4917c6767abf4be1c5ff0d77babac76fd024e070` |
+| `archive/lookahead-long-validation` | `6ff47101d08778ebb8621dd8def23f949da7d557` |
+| `archive/ppo-counterfactual-resume-identity` | `8f51b7b35a6ef159b4b3256ccab03f4204513415` |
+
+`git ls-remote` 和 GitHub API 读回确认只剩 `main`、`codex/hardware-safe-autonomy` 与 `dependabot/pip/torch-2.12.1cpu`。默认分支是 `main`，[PR #1](https://github.com/u-wyh/tetris-ai-benchmark/pull/1) 仍开放。逐一验证 14 个旧分支的末端提交，均可从保留分支或归档标签到达。
