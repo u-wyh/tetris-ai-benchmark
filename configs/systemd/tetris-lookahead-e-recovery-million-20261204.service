@@ -1,0 +1,17 @@
+[Unit]
+Description=Compare the Lookahead E recovery switch on eight new long games
+ConditionPathExists=!/media/wyh/u/tetris-ai-benchmark-runs/lookahead_e_survival_20261204/fresh_million/published_commit.txt
+StartLimitIntervalSec=1h
+StartLimitBurst=4
+
+[Service]
+Type=exec
+WorkingDirectory=%h/projects/tetris-ai-benchmark
+ExecStart=/bin/bash %h/projects/tetris-ai-benchmark/scripts/run_lookahead_e_recovery_validation.sh --million
+Restart=on-failure
+RestartSec=5min
+StandardOutput=append:%h/projects/tetris-ai-benchmark/runs/lookahead_e_recovery_million_20261204.queue.log
+StandardError=append:%h/projects/tetris-ai-benchmark/runs/lookahead_e_recovery_million_20261204.queue.log
+
+[Install]
+WantedBy=default.target

@@ -15,6 +15,7 @@ HORIZON = 512
 SWITCH_HEIGHT = 10
 RECOVERY_HEIGHT = 4
 RECOVERY_HOLES = 2
+CHECKPOINT_INTERVAL = 10_000
 
 
 def board_height(board):
@@ -100,10 +101,14 @@ def recover_snapshot(study, path, expected, output):
     return before, actions[start:], scores[start:], risk, terminal
 
 
-def branch(study, before, seed, start, mode, archived_actions=None, archived_scores=None, horizon=HORIZON):
+def branch(study, before, seed, start, mode, archived_actions=None, archived_scores=None, horizon=HORIZON,
+           checkpoint=None, stop_after=None):
     from training.candidate_features import board_features
 
     cap = start + horizon
+    limit = cap if stop_after is None else start + stop_after
+    if not start < limit <= cap:
+        raise ValueError("Invalid branch stopping point")
     env = study.LongCandidateTetrisEnv(max_pieces=cap)
     env.reset(seed=seed)
     state = env.get_state()
@@ -113,9 +118,21 @@ def branch(study, before, seed, start, mode, archived_actions=None, archived_sco
     gate = RecoverySwitch()
     scores = [0]
     bc_steps, switches = 0, []
-    was_bc = False
+    identity = (seed, start, mode, cap)
+    if checkpoint is not None and checkpoint.is_file():
+        saved = study.read_blob(checkpoint)
+        if saved["identity"] != identity:
+            raise RuntimeError("Branch checkpoint identity differs")
+        env.set_state(saved["env"])
+        scores, bc_steps, switches = saved["scores"], saved["bc_steps"], saved["switches"]
+        gate.active = saved["recovering"]
+        if (env.pieces > limit or len(scores) != env.pieces - start + 1
+                or scores[-1] != env.core.score - before.score):
+            raise RuntimeError("Branch checkpoint scores or position differ")
+    was_bc = bool(switches and switches[-1]["use_bc"])
+    over = env.core.phase == "over"
     try:
-        while env.pieces < cap:
+        while env.pieces < limit and not over:
             observation, mask = env.get_observation(), env.action_masks()
             public = env.core.get_public_observation()
             use_bc = mode == "bc" or (mode == "recovery" and gate.use_bc(public["board"], board_features))
@@ -135,6 +152,13 @@ def branch(study, before, seed, start, mode, archived_actions=None, archived_sco
             scores.append(int(info["score"]) - int(before.score))
             if archived_scores is not None and mode == "lookahead_e" and info["score"] != int(archived_scores[offset + 1]):
                 raise RuntimeError("Original planner score differed from the archive")
+            if checkpoint is not None and (over or env.pieces == limit
+                                           or (env.pieces - start) % CHECKPOINT_INTERVAL == 0):
+                study.guard()
+                study.save_blob(checkpoint, dict(identity=identity, env=env.get_state(), scores=scores,
+                                                  bc_steps=bc_steps, switches=switches, recovering=gate.active))
+                write_json(checkpoint.with_suffix(".json"), dict(at=now(), pieces=env.pieces, mode=mode,
+                                                                 seed=seed, game_over=bool(over)))
             if over or capped:
                 break
         return dict(pieces=env.pieces - start, game_over=bool(over), score=scores[-1], scores=scores,

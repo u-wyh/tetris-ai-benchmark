@@ -1,0 +1,29 @@
+{
+  "seeds": [
+    3487214200,
+    3487214201,
+    3487214202,
+    3487214203,
+    3487214204,
+    3487214205,
+    3487214206,
+    3487214207
+  ],
+  "cap": 1000000,
+  "stages": [
+    200000,
+    1000000
+  ],
+  "modes": [
+    "lookahead_e",
+    "bc",
+    "recovery"
+  ],
+  "source_protocol_sha256": "0a499ddaf7a7d70f7e238f3af7e9c78a50fa6f3798975d6b9ea3f4344fe20dd3",
+  "validation_sha256": "a082fe1669a56c597b85a9b71610e9d6b0a6cdc6b46cbf4ce4ec7a399d2b7513",
+  "recovery_sha256": "a995a24234915bdc4ae31a07874f96847875860e4bda4c224b0093c595e2a302",
+  "switch_height": 10,
+  "recovery_height": 4,
+  "recovery_holes": 2,
+  "checkpoint_interval": 10000
+}
