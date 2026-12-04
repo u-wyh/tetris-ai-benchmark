@@ -100,10 +100,10 @@ def recover_snapshot(study, path, expected, output):
     return before, actions[start:], scores[start:], risk, terminal
 
 
-def branch(study, before, seed, start, mode, archived_actions, archived_scores):
+def branch(study, before, seed, start, mode, archived_actions=None, archived_scores=None, horizon=HORIZON):
     from training.candidate_features import board_features
 
-    cap = start + HORIZON
+    cap = start + horizon
     env = study.LongCandidateTetrisEnv(max_pieces=cap)
     env.reset(seed=seed)
     state = env.get_state()
@@ -128,11 +128,12 @@ def branch(study, before, seed, start, mode, archived_actions, archived_scores):
                 switches.append(dict(pieces=env.pieces, height=board_height(public["board"]), use_bc=use_bc))
                 was_bc = use_bc
             offset = env.pieces - start
-            if not mask[action] or (mode == "lookahead_e" and action != int(archived_actions[offset])):
+            if not mask[action] or (archived_actions is not None and mode == "lookahead_e"
+                                    and action != int(archived_actions[offset])):
                 raise RuntimeError("Illegal action or original planner differed from the archive")
             _, _, over, capped, info = env.step(int(action))
             scores.append(int(info["score"]) - int(before.score))
-            if mode == "lookahead_e" and info["score"] != int(archived_scores[offset + 1]):
+            if archived_scores is not None and mode == "lookahead_e" and info["score"] != int(archived_scores[offset + 1]):
                 raise RuntimeError("Original planner score differed from the archive")
             if over or capped:
                 break
