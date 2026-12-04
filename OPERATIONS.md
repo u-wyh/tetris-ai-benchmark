@@ -4044,3 +4044,5 @@
 - 2026-11-28T12:27:33+08:00：第 5 段评测后，local_codex 选择 continue。证据：`/home/wyh/projects/tetris-ai-benchmark/runs/student_ppo_three_day_20261127/block_03/reference/`。
 
 - 2026-11-28T12:27:34+08:00：监督训练收尾，状态 completed，已记录训练 11544 秒、Codex 已应用决策 2 次。证据：`/home/wyh/projects/tetris-ai-benchmark/runs/student_ppo_three_day_20261127/block_03/reference/`。
+
+- 2026-12-04T10:49:13+08:00：整理仓库首页、复现手册和实验索引，新增只读规则一致性 CI、Actions 更新配置和漏洞报告说明。68 项网页测试与 6 项规则一致性测试通过，Actionlint、49 个相对链接及本地网页资源检查通过。证据：`reports/repository-maintenance-20261204.md`、`.github/workflows/ci.yml`。
