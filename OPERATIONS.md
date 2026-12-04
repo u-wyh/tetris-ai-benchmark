@@ -246,3 +246,5 @@
 - 2026-10-20 14:09 +0800：扩大 Python 回归发现历史 V2 Hold 配置代码哈希与当前实现不符，`tests/test_candidate_vs_v2_hold.py` 两项失败；全量测试中止时 64 通过、1 跳过。发布相关定向 Python 28 项另行通过。未修改历史配置、规则或权重；暂缓创建 `v1.0.0` 标签。证据：`reports/releases/v1.0.0.md`。
 
 - 2026-12-04T11:21:08+08:00：按用户要求将 GitHub About 改为中文并从 GitHub 读回确认。将首页、复现手册、CI 和安全政策移植到 `main`；研究资料引用 `12140ad` 中的固定版本。证据：`reports/repository-maintenance-20261204.md`。
+
+- 2026-12-04T11:24:25+08:00：`main` 的文档和 CI 已推送并通过托管验证（run `47258655666`）。已创建 `archive/hardware-safe-autonomy-20261204` 并原子删除研发远端分支；GitHub 读回仅有 `main` 和 Dependabot PR 的临时分支。证据：`reports/repository-maintenance-20261204.md`。
