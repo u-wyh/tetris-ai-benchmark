@@ -1,0 +1,593 @@
+{
+  "at": "2026-12-04T10:35:08+08:00",
+  "protocol": {
+    "seeds": [
+      3487214100,
+      3487214101,
+      3487214102,
+      3487214103
+    ],
+    "cap": 20000,
+    "modes": [
+      "lookahead_e",
+      "bc",
+      "recovery"
+    ],
+    "source_protocol_sha256": "0a499ddaf7a7d70f7e238f3af7e9c78a50fa6f3798975d6b9ea3f4344fe20dd3",
+    "validation_sha256": "015ad5be9b35ba96514269459cebef8c3c1b018d383278678d6b2fe950b3b654",
+    "recovery_sha256": "eb787cbf2d575fb72ea385f121ad50c61411aede664fac3ab6751f29d05f7f7a",
+    "switch_height": 10,
+    "recovery_height": 4,
+    "recovery_holes": 2
+  },
+  "pairs": [
+    {
+      "seed": 3487214100,
+      "shared_pieces": 20000,
+      "bc": {
+        "pieces": 20000,
+        "game_over": false,
+        "score": 334608400,
+        "final_height": 3,
+        "final_holes": 0,
+        "bc_steps": 20000,
+        "switches": [
+          {
+            "pieces": 0,
+            "height": 0,
+            "use_bc": true
+          }
+        ],
+        "shared_score": 334608400
+      },
+      "lookahead_e": {
+        "pieces": 20000,
+        "game_over": false,
+        "score": 368812100,
+        "final_height": 2,
+        "final_holes": 0,
+        "bc_steps": 0,
+        "switches": [],
+        "shared_score": 368812100
+      },
+      "recovery": {
+        "pieces": 20000,
+        "game_over": false,
+        "score": 368620400,
+        "final_height": 3,
+        "final_holes": 0,
+        "bc_steps": 63,
+        "switches": [
+          {
+            "pieces": 3473,
+            "height": 10,
+            "use_bc": true
+          },
+          {
+            "pieces": 3480,
+            "height": 4,
+            "use_bc": false
+          },
+          {
+            "pieces": 4593,
+            "height": 11,
+            "use_bc": true
+          },
+          {
+            "pieces": 4612,
+            "height": 3,
+            "use_bc": false
+          },
+          {
+            "pieces": 8725,
+            "height": 11,
+            "use_bc": true
+          },
+          {
+            "pieces": 8730,
+            "height": 4,
+            "use_bc": false
+          },
+          {
+            "pieces": 12237,
+            "height": 10,
+            "use_bc": true
+          },
+          {
+            "pieces": 12241,
+            "height": 4,
+            "use_bc": false
+          },
+          {
+            "pieces": 13869,
+            "height": 10,
+            "use_bc": true
+          },
+          {
+            "pieces": 13878,
+            "height": 4,
+            "use_bc": false
+          },
+          {
+            "pieces": 16117,
+            "height": 10,
+            "use_bc": true
+          },
+          {
+            "pieces": 16124,
+            "height": 4,
+            "use_bc": false
+          },
+          {
+            "pieces": 17918,
+            "height": 11,
+            "use_bc": true
+          },
+          {
+            "pieces": 17930,
+            "height": 4,
+            "use_bc": false
+          }
+        ],
+        "shared_score": 368620400
+      }
+    },
+    {
+      "seed": 3487214101,
+      "shared_pieces": 20000,
+      "bc": {
+        "pieces": 20000,
+        "game_over": false,
+        "score": 332719900,
+        "final_height": 2,
+        "final_holes": 0,
+        "bc_steps": 20000,
+        "switches": [
+          {
+            "pieces": 0,
+            "height": 0,
+            "use_bc": true
+          }
+        ],
+        "shared_score": 332719900
+      },
+      "lookahead_e": {
+        "pieces": 20000,
+        "game_over": false,
+        "score": 367149100,
+        "final_height": 3,
+        "final_holes": 0,
+        "bc_steps": 0,
+        "switches": [],
+        "shared_score": 367149100
+      },
+      "recovery": {
+        "pieces": 20000,
+        "game_over": false,
+        "score": 367323300,
+        "final_height": 7,
+        "final_holes": 0,
+        "bc_steps": 139,
+        "switches": [
+          {
+            "pieces": 704,
+            "height": 11,
+            "use_bc": true
+          },
+          {
+            "pieces": 711,
+            "height": 4,
+            "use_bc": false
+          },
+          {
+            "pieces": 3759,
+            "height": 10,
+            "use_bc": true
+          },
+          {
+            "pieces": 3774,
+            "height": 4,
+            "use_bc": false
+          },
+          {
+            "pieces": 4151,
+            "height": 10,
+            "use_bc": true
+          },
+          {
+            "pieces": 4164,
+            "height": 4,
+            "use_bc": false
+          },
+          {
+            "pieces": 5817,
+            "height": 10,
+            "use_bc": true
+          },
+          {
+            "pieces": 5827,
+            "height": 4,
+            "use_bc": false
+          },
+          {
+            "pieces": 7625,
+            "height": 10,
+            "use_bc": true
+          },
+          {
+            "pieces": 7637,
+            "height": 3,
+            "use_bc": false
+          },
+          {
+            "pieces": 8185,
+            "height": 10,
+            "use_bc": true
+          },
+          {
+            "pieces": 8188,
+            "height": 4,
+            "use_bc": false
+          },
+          {
+            "pieces": 12835,
+            "height": 11,
+            "use_bc": true
+          },
+          {
+            "pieces": 12844,
+            "height": 3,
+            "use_bc": false
+          },
+          {
+            "pieces": 14172,
+            "height": 10,
+            "use_bc": true
+          },
+          {
+            "pieces": 14177,
+            "height": 3,
+            "use_bc": false
+          },
+          {
+            "pieces": 15036,
+            "height": 10,
+            "use_bc": true
+          },
+          {
+            "pieces": 15047,
+            "height": 4,
+            "use_bc": false
+          },
+          {
+            "pieces": 17768,
+            "height": 10,
+            "use_bc": true
+          },
+          {
+            "pieces": 17806,
+            "height": 4,
+            "use_bc": false
+          },
+          {
+            "pieces": 19035,
+            "height": 10,
+            "use_bc": true
+          },
+          {
+            "pieces": 19051,
+            "height": 4,
+            "use_bc": false
+          }
+        ],
+        "shared_score": 367323300
+      }
+    },
+    {
+      "seed": 3487214102,
+      "shared_pieces": 20000,
+      "bc": {
+        "pieces": 20000,
+        "game_over": false,
+        "score": 334756200,
+        "final_height": 4,
+        "final_holes": 0,
+        "bc_steps": 20000,
+        "switches": [
+          {
+            "pieces": 0,
+            "height": 0,
+            "use_bc": true
+          }
+        ],
+        "shared_score": 334756200
+      },
+      "lookahead_e": {
+        "pieces": 20000,
+        "game_over": false,
+        "score": 368209500,
+        "final_height": 3,
+        "final_holes": 0,
+        "bc_steps": 0,
+        "switches": [],
+        "shared_score": 368209500
+      },
+      "recovery": {
+        "pieces": 20000,
+        "game_over": false,
+        "score": 371097400,
+        "final_height": 4,
+        "final_holes": 0,
+        "bc_steps": 142,
+        "switches": [
+          {
+            "pieces": 22,
+            "height": 11,
+            "use_bc": true
+          },
+          {
+            "pieces": 32,
+            "height": 4,
+            "use_bc": false
+          },
+          {
+            "pieces": 1725,
+            "height": 10,
+            "use_bc": true
+          },
+          {
+            "pieces": 1744,
+            "height": 4,
+            "use_bc": false
+          },
+          {
+            "pieces": 3869,
+            "height": 10,
+            "use_bc": true
+          },
+          {
+            "pieces": 3878,
+            "height": 4,
+            "use_bc": false
+          },
+          {
+            "pieces": 4356,
+            "height": 10,
+            "use_bc": true
+          },
+          {
+            "pieces": 4361,
+            "height": 3,
+            "use_bc": false
+          },
+          {
+            "pieces": 5999,
+            "height": 10,
+            "use_bc": true
+          },
+          {
+            "pieces": 6010,
+            "height": 4,
+            "use_bc": false
+          },
+          {
+            "pieces": 12534,
+            "height": 11,
+            "use_bc": true
+          },
+          {
+            "pieces": 12539,
+            "height": 4,
+            "use_bc": false
+          },
+          {
+            "pieces": 13165,
+            "height": 10,
+            "use_bc": true
+          },
+          {
+            "pieces": 13169,
+            "height": 3,
+            "use_bc": false
+          },
+          {
+            "pieces": 13379,
+            "height": 11,
+            "use_bc": true
+          },
+          {
+            "pieces": 13393,
+            "height": 4,
+            "use_bc": false
+          },
+          {
+            "pieces": 14791,
+            "height": 10,
+            "use_bc": true
+          },
+          {
+            "pieces": 14798,
+            "height": 4,
+            "use_bc": false
+          },
+          {
+            "pieces": 16452,
+            "height": 10,
+            "use_bc": true
+          },
+          {
+            "pieces": 16498,
+            "height": 3,
+            "use_bc": false
+          },
+          {
+            "pieces": 16888,
+            "height": 10,
+            "use_bc": true
+          },
+          {
+            "pieces": 16900,
+            "height": 4,
+            "use_bc": false
+          }
+        ],
+        "shared_score": 371097400
+      }
+    },
+    {
+      "seed": 3487214103,
+      "shared_pieces": 20000,
+      "bc": {
+        "pieces": 20000,
+        "game_over": false,
+        "score": 334018600,
+        "final_height": 2,
+        "final_holes": 0,
+        "bc_steps": 20000,
+        "switches": [
+          {
+            "pieces": 0,
+            "height": 0,
+            "use_bc": true
+          }
+        ],
+        "shared_score": 334018600
+      },
+      "lookahead_e": {
+        "pieces": 20000,
+        "game_over": false,
+        "score": 368663200,
+        "final_height": 2,
+        "final_holes": 0,
+        "bc_steps": 0,
+        "switches": [],
+        "shared_score": 368663200
+      },
+      "recovery": {
+        "pieces": 20000,
+        "game_over": false,
+        "score": 370115200,
+        "final_height": 5,
+        "final_holes": 0,
+        "bc_steps": 84,
+        "switches": [
+          {
+            "pieces": 1542,
+            "height": 10,
+            "use_bc": true
+          },
+          {
+            "pieces": 1556,
+            "height": 4,
+            "use_bc": false
+          },
+          {
+            "pieces": 6000,
+            "height": 10,
+            "use_bc": true
+          },
+          {
+            "pieces": 6009,
+            "height": 4,
+            "use_bc": false
+          },
+          {
+            "pieces": 6937,
+            "height": 10,
+            "use_bc": true
+          },
+          {
+            "pieces": 6943,
+            "height": 4,
+            "use_bc": false
+          },
+          {
+            "pieces": 8968,
+            "height": 10,
+            "use_bc": true
+          },
+          {
+            "pieces": 8980,
+            "height": 3,
+            "use_bc": false
+          },
+          {
+            "pieces": 10233,
+            "height": 10,
+            "use_bc": true
+          },
+          {
+            "pieces": 10242,
+            "height": 3,
+            "use_bc": false
+          },
+          {
+            "pieces": 11769,
+            "height": 10,
+            "use_bc": true
+          },
+          {
+            "pieces": 11776,
+            "height": 4,
+            "use_bc": false
+          },
+          {
+            "pieces": 15659,
+            "height": 10,
+            "use_bc": true
+          },
+          {
+            "pieces": 15670,
+            "height": 4,
+            "use_bc": false
+          },
+          {
+            "pieces": 18531,
+            "height": 10,
+            "use_bc": true
+          },
+          {
+            "pieces": 18539,
+            "height": 3,
+            "use_bc": false
+          },
+          {
+            "pieces": 19615,
+            "height": 10,
+            "use_bc": true
+          },
+          {
+            "pieces": 19623,
+            "height": 4,
+            "use_bc": false
+          }
+        ],
+        "shared_score": 370115200
+      }
+    }
+  ],
+  "totals": {
+    "lookahead_e": {
+      "pieces": 80000,
+      "game_over": 0,
+      "score": 1472833900,
+      "shared_score": 1472833900,
+      "bc_steps": 0
+    },
+    "bc": {
+      "pieces": 80000,
+      "game_over": 0,
+      "score": 1336103100,
+      "shared_score": 1336103100,
+      "bc_steps": 80000
+    },
+    "recovery": {
+      "pieces": 80000,
+      "game_over": 0,
+      "score": 1477156300,
+      "shared_score": 1477156300,
+      "bc_steps": 428
+    }
+  },
+  "scope": "Four ordinary starts with a 20K cap. This checks scoring and switch frequency, and does not establish million-piece survival."
+}
