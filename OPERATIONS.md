@@ -4050,3 +4050,5 @@
 - 2026-12-04T11:01:13+08:00：GitHub 仓库整理的 `eafa0f9` 已推送，托管 CI 通过。已填写 About 与 Topics，启用 Actions 完整 SHA 固定要求、私密漏洞报告、Dependabot 告警和安全更新。GitHub API 读回确认，并注销临时 CLI 会话。证据：`reports/repository-maintenance-20261204.md` 与 GitHub Actions run `47254540370`。
 
 - 2026-12-04T11:17:19+08:00：经用户确认，创建 3 个归档标签并原子删除 14 条历史远端分支。GitHub 读回确认剩余 3 条分支，全部 14 个旧分支末端提交均仍可从远端引用到达。证据：`reports/repository-maintenance-20261204.md` 的分支清理结果。
+
+- 2026-12-05T20:56:44+08:00：风险搜索复盘覆盖原版三场出局，三场均撑满 512 块；原版、BC 和搜索版的分阶段断点测试通过。已启用连续验证，先在已知队列的 8 个同种子开局跑至 20 万块，再对符合门槛的版本使用独立种子续至百万块。证据：`reports/experiments/lookahead_survival_search_pilot_20261205.json` 与 `/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/`。

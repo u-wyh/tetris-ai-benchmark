@@ -1,0 +1,15 @@
+[Unit]
+Description=Validate Lookahead survival search against BC and the original planner
+ConditionPathExists=!/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/published_commit.txt
+StartLimitIntervalSec=1h
+StartLimitBurst=4
+
+[Service]
+Type=exec
+WorkingDirectory=%h/.codex/worktrees/lookahead-survival-search/tetris-ai-benchmark
+ExecStart=/bin/bash %h/.codex/worktrees/lookahead-survival-search/tetris-ai-benchmark/scripts/run_lookahead_survival_search.sh
+Restart=on-failure
+RestartSec=5min
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,83 @@
+{
+  "at": "2026-12-05T20:52:02+08:00",
+  "protocol": {
+    "source_protocol_sha256": "0a499ddaf7a7d70f7e238f3af7e9c78a50fa6f3798975d6b9ea3f4344fe20dd3",
+    "archive_report_sha256": "ea3b6c8d5b29fba0695aaa8ed87437926f06e22a94c5dd5fc642c373d7a8f713",
+    "implementation_sha256": "15b38696dfc740e18fb06516765286b9b13044ffd2222a6a7338fad1ea1ee0f6",
+    "config": {
+      "trigger_height": 8,
+      "root_candidates": 5,
+      "branch_candidates": 4,
+      "beam_width": 2,
+      "depth": 4,
+      "improvement_margin": 8.0
+    },
+    "seeds": [
+      3102862003,
+      3102862007,
+      3102862013
+    ],
+    "horizon": 512,
+    "window_before_death": 128
+  },
+  "cases": [
+    {
+      "seed": 3102862003,
+      "start_pieces": 67286,
+      "original_death": 67414,
+      "shared_pieces": 128,
+      "original_shared_score": 13737700,
+      "candidate": {
+        "pieces": 512,
+        "game_over": false,
+        "score": 64029500,
+        "final_height": 3,
+        "final_holes": 1,
+        "bc_steps": 0,
+        "switches": [],
+        "shared_score": 17242900,
+        "searched": 7,
+        "changed": 2
+      }
+    },
+    {
+      "seed": 3102862007,
+      "start_pieces": 785822,
+      "original_death": 785950,
+      "shared_pieces": 128,
+      "original_shared_score": 163461800,
+      "candidate": {
+        "pieces": 512,
+        "game_over": false,
+        "score": 710624600,
+        "final_height": 3,
+        "final_holes": 0,
+        "bc_steps": 0,
+        "switches": [],
+        "shared_score": 182326500,
+        "searched": 9,
+        "changed": 3
+      }
+    },
+    {
+      "seed": 3102862013,
+      "start_pieces": 737524,
+      "original_death": 737652,
+      "shared_pieces": 128,
+      "original_shared_score": 144566100,
+      "candidate": {
+        "pieces": 512,
+        "game_over": false,
+        "score": 717130400,
+        "final_height": 1,
+        "final_holes": 0,
+        "bc_steps": 0,
+        "switches": [],
+        "shared_score": 191776200,
+        "searched": 9,
+        "changed": 1
+      }
+    }
+  ],
+  "scope": "Branches from three archived loss states. Whole-game survival requires a separate test."
+}
