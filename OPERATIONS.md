@@ -4052,3 +4052,13 @@
 - 2026-12-04T11:17:19+08:00：经用户确认，创建 3 个归档标签并原子删除 14 条历史远端分支。GitHub 读回确认剩余 3 条分支，全部 14 个旧分支末端提交均仍可从远端引用到达。证据：`reports/repository-maintenance-20261204.md` 的分支清理结果。
 
 - 2026-12-05T20:56:44+08:00：风险搜索复盘覆盖原版三场出局，三场均撑满 512 块；原版、BC 和搜索版的分阶段断点测试通过。已启用连续验证，先在已知队列的 8 个同种子开局跑至 20 万块，再对符合门槛的版本使用独立种子续至百万块。证据：`reports/experiments/lookahead_survival_search_pilot_20261205.json` 与 `/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/`。
+
+- 2026-12-05T20:56:46+08:00：启动或续跑 Lookahead 风险搜索验证。证据：`/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/`。
+
+- 2026-12-05T20:56:46+08:00：资源保护：启动受保护任务 tetris-guard-2195246-1796475406408993286，CPU亲和性[4, 6, 8, 10, 12, 14]，初始配额100%，内存上限6GiB。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-05T20:57:47+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额100%→125%，CPU68.75°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-05T20:59:29+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.125°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-05T21:05:36+08:00：风险搜索验证已启动。同种子 3487214204 在固定高度切换版第 10,523 块出局，风险搜索版已保存 20,000 块存活检查点。证据：`reports/experiments/lookahead_survival_search_early_regression_20261205.json`。

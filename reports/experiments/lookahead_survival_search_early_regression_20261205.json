@@ -1,0 +1,30 @@
+{
+  "at": "2026-12-05T21:05:36+08:00",
+  "seed": 3487214204,
+  "cap": 20000,
+  "rows": {
+    "search": {
+      "pieces_at_least": 20000,
+      "score_at_cap": 365664400,
+      "checkpoint_sha256": "63a9a1fe7154552373f37f275c3b62b8376f5eda4fb02fe1ecae271d34329597"
+    },
+    "bc": {
+      "observed_pieces": 200000,
+      "game_over": false,
+      "source_sha256": "7b2fff62441132951cdec79eb752add7008dc38c8dd1cbc2ced9728c4d90e030",
+      "score_at_cap": 333470800
+    },
+    "lookahead_e": {
+      "observed_pieces": 200000,
+      "game_over": false,
+      "source_sha256": "e40ee42ae7659048881474f11ba2217453000232360200b3105814b3ca97e522",
+      "score_at_cap": 369985600
+    },
+    "recovery": {
+      "observed_pieces": 10523,
+      "game_over": true,
+      "source_sha256": "bff2b1ec33e165758f1d6fd39f8b67bd4bfedb31ae04bc8f6679dd53dd8da655"
+    }
+  },
+  "scope": "Observed checkpoint from the ongoing 200K screen."
+}
