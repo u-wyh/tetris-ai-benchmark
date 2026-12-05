@@ -76,5 +76,14 @@ if ! git cat-file -e "HEAD:$report" 2>/dev/null; then
     git commit --only -m 'Archive the new-seed Lookahead E recovery comparison' -- "${files[@]}"
 fi
 git diff --quiet HEAD -- "${files[@]}"
-git push origin "HEAD:refs/heads/$branch"
-git log -1 --format=%H -- "$report" > "$run/published_commit.txt"
+if git ls-remote --exit-code --heads origin "refs/heads/$branch" >/dev/null; then
+    git push origin "HEAD:refs/heads/$branch"
+    git log -1 --format=%H -- "$report" > "$run/published_commit.txt"
+else
+    remote_status=$?
+    if [[ "$remote_status" != 2 ]]; then
+        exit "$remote_status"
+    fi
+    git log -1 --format=%H -- "$report" > "$run/local_commit.txt"
+    printf 'Archived locally because the remote experiment branch has been retired.\n'
+fi
