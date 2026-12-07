@@ -4062,3 +4062,543 @@
 - 2026-12-05T20:59:29+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.125°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
 
 - 2026-12-05T21:05:36+08:00：风险搜索验证已启动。同种子 3487214204 在固定高度切换版第 10,523 块出局，风险搜索版已保存 20,000 块存活检查点。证据：`reports/experiments/lookahead_survival_search_early_regression_20261205.json`。
+
+- 2026-12-05T21:14:58+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-05T21:16:11+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.125°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-05T21:20:45+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU46.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-05T21:22:03+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.0°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-05T23:09:37+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-05T23:10:59+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.25°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T00:59:14+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T01:00:25+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.25°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T01:15:45+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.25°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T01:16:59+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.125°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T01:47:55+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU81.25°C/GPU46.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T01:47:57+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→100%，CPU81.875°C/GPU46.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T01:47:59+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额100%→75%，CPU81.875°C/GPU46.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T01:49:05+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额75%→100%，CPU60.0°C/GPU42.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T01:50:06+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额100%→125%，CPU68.0°C/GPU44.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T01:51:07+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU71.625°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T03:12:33+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T03:13:51+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.125°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T06:04:12+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.375°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T06:05:38+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.0°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T06:32:05+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.25°C/GPU48.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T06:33:20+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU71.75°C/GPU44.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T07:30:31+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T07:31:42+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU71.75°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T07:46:15+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T07:48:10+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU71.875°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T07:52:40+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.125°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T07:54:00+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.25°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T07:57:14+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T07:58:27+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.375°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T08:08:45+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T08:10:05+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.125°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T09:30:36+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.125°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T09:35:23+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.875°C/GPU46.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T09:35:57+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T09:38:02+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.875°C/GPU46.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T09:38:35+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T09:42:05+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.5°C/GPU46.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T09:53:01+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T09:57:37+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.625°C/GPU46.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T09:58:08+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T10:20:23+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.25°C/GPU46.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T10:21:14+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T10:24:18+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.625°C/GPU46.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T10:41:41+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T11:53:42+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→100%，CPU80.25°C/GPU46.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T11:53:44+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额100%→75%，CPU80.375°C/GPU46.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T11:54:57+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额75%→100%，CPU72.0°C/GPU44.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T11:55:01+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额100%→75%，CPU80.625°C/GPU44.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T11:56:07+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额75%→100%，CPU71.375°C/GPU44.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T11:56:11+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额100%→75%，CPU80.625°C/GPU44.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T11:57:18+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额75%→100%，CPU60.875°C/GPU44.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T11:58:20+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额100%→125%，CPU68.75°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T15:57:35+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.625°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T16:54:34+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU46.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T16:56:00+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.375°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T16:58:27+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T16:59:47+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.375°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T17:02:10+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU46.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T17:03:31+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.25°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T17:04:04+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU46.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T17:06:13+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.75°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T17:07:20+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU46.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T17:08:50+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.375°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T17:09:31+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T17:11:15+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.5°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T17:11:56+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.125°C/GPU46.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T17:13:24+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.625°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T17:14:44+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU46.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T17:16:32+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.75°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T17:18:04+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T17:20:34+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.375°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T17:26:05+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T17:27:27+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.375°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T17:29:15+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T17:31:28+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.25°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T17:33:49+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T17:35:11+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.5°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T17:36:47+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T17:38:07+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.375°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T17:39:34+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.125°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T17:40:48+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.5°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T17:44:47+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T17:46:40+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.5°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T17:47:41+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T17:50:06+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.25°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T17:53:39+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T17:56:55+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.25°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T17:59:10+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.125°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T18:00:32+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.375°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T18:01:49+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T18:03:17+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.625°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T18:07:13+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.25°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T18:08:57+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.625°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T18:10:00+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T18:12:25+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.5°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T18:13:29+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T18:15:11+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.25°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T18:16:10+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.125°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T18:17:44+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.625°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T18:18:38+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T18:20:03+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.625°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T18:20:38+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T18:22:10+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.125°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T18:23:54+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T18:25:22+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.5°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T18:35:13+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T18:36:43+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.125°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T18:51:35+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T18:53:07+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.125°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T20:11:41+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.125°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T20:13:13+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.375°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T20:14:28+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T20:16:15+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.375°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T20:17:22+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T20:18:56+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.625°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T20:20:02+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.125°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T20:21:50+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.5°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T20:22:37+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T20:24:11+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.5°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T20:25:41+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T20:28:14+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.375°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T20:30:07+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.125°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T20:31:27+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.375°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T20:32:26+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T20:34:06+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.5°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T20:35:18+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T20:36:50+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.125°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T20:38:44+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T20:40:06+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.5°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T20:41:32+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T20:42:58+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.375°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T20:45:14+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T20:46:36+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.375°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T20:47:58+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T20:49:18+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.25°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T20:50:17+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T20:51:39+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.625°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T20:53:29+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T20:54:55+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.625°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T20:56:01+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T20:57:22+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.75°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T20:58:20+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.125°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T20:59:41+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.5°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T21:01:11+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.125°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T21:02:35+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.625°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T21:03:32+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T21:04:46+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.125°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T21:05:49+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T21:07:19+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.5°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T21:08:21+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T21:09:53+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.5°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T21:10:50+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T21:12:16+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.75°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T21:13:05+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T21:14:37+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.625°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T21:15:36+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.125°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T21:17:12+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.375°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T21:18:28+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T21:19:50+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.5°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T21:57:49+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T22:00:12+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.0°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T22:01:07+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T22:03:45+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.375°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T22:05:27+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T22:08:16+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.375°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T22:09:22+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T22:10:35+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.25°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T22:33:48+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T22:35:14+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.25°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T22:44:54+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T22:46:16+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.25°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T23:01:36+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T23:02:56+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.375°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T23:05:38+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T23:06:57+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.125°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T23:09:12+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T23:10:46+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.5°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T23:12:16+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T23:13:46+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.5°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T23:28:34+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T23:30:00+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.25°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T23:35:35+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T23:36:59+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.25°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T23:47:32+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.375°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T23:48:46+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.375°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T23:49:19+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU81.125°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T23:50:04+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→100%，CPU80.375°C/GPU48.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T23:54:40+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额100%→125%，CPU68.625°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T23:56:32+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→100%，CPU80.25°C/GPU48.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-06T23:58:12+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额100%→125%，CPU68.875°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-07T00:10:04+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.75°C/GPU46.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-07T01:11:21+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-07T02:00:46+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.75°C/GPU46.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-07T04:24:02+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.5°C/GPU48.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-07T04:25:54+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.625°C/GPU46.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-07T06:33:06+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU49.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-07T06:34:32+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.375°C/GPU46.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-07T10:35:06+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.25°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-07T10:36:21+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.375°C/GPU46.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-07T10:51:37+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-07T11:32:00+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.25°C/GPU46.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-07T11:38:53+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU48.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-07T11:40:25+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.375°C/GPU46.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-07T11:42:03+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.125°C/GPU49.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-07T11:42:05+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→100%，CPU83.0°C/GPU55.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-07T11:42:07+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额100%→75%，CPU82.625°C/GPU57.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-07T11:42:10+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额75%→50%，CPU82.625°C/GPU59.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-07T11:44:02+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额50%→75%，CPU54.625°C/GPU43.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-07T11:45:50+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额75%→100%，CPU60.875°C/GPU44.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-07T11:46:51+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额100%→125%，CPU68.375°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-07T11:47:53+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→150%，CPU72.75°C/GPU46.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T02:54:30+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额150%→125%，CPU80.0°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T02:54:34+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额125%→100%，CPU80.375°C/GPU44.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T02:54:36+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额100%→75%，CPU80.5°C/GPU44.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T02:55:42+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额75%→100%，CPU68.75°C/GPU43.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T02:56:02+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额100%→75%，CPU80.0°C/GPU44.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T02:57:08+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额75%→100%，CPU67.0°C/GPU43.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T03:00:18+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额100%→75%，CPU80.0°C/GPU44.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T03:01:23+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额75%→100%，CPU69.5°C/GPU43.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T03:03:17+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额100%→75%，CPU80.125°C/GPU44.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T03:04:23+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额75%→100%，CPU68.0°C/GPU43.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T03:08:32+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额100%→75%，CPU80.0°C/GPU44.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T03:09:37+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额75%→100%，CPU70.0°C/GPU43.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T03:09:56+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额100%→75%，CPU80.25°C/GPU44.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T03:11:01+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额75%→100%，CPU67.75°C/GPU43.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T03:15:26+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额100%→75%，CPU80.0°C/GPU44.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T03:16:32+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额75%→100%，CPU67.125°C/GPU43.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T03:16:54+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额100%→75%，CPU80.125°C/GPU44.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T03:18:00+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额75%→100%，CPU67.875°C/GPU43.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T03:20:14+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额100%→75%，CPU80.125°C/GPU44.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T03:21:20+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额75%→100%，CPU67.625°C/GPU43.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T03:21:34+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额100%→75%，CPU80.125°C/GPU44.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T03:22:37+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额75%→100%，CPU69.75°C/GPU43.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T03:22:52+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额100%→75%，CPU80.0°C/GPU44.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T03:23:57+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额75%→100%，CPU69.125°C/GPU43.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T03:24:15+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额100%→75%，CPU80.0°C/GPU44.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T03:25:21+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额75%→100%，CPU68.375°C/GPU43.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T03:29:48+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额100%→75%，CPU80.25°C/GPU44.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T03:30:54+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额75%→100%，CPU67.875°C/GPU43.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T03:31:49+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额100%→75%，CPU80.25°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T03:32:54+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额75%→100%，CPU67.625°C/GPU43.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T03:34:26+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额100%→75%，CPU80.25°C/GPU44.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T03:35:31+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额75%→100%，CPU67.75°C/GPU43.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T03:36:27+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额100%→75%，CPU80.5°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T03:37:32+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额75%→100%，CPU67.875°C/GPU43.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T03:37:59+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额100%→75%，CPU80.125°C/GPU44.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T03:39:04+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额75%→100%，CPU69.75°C/GPU43.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T03:39:18+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额100%→75%，CPU80.25°C/GPU44.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T03:40:24+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额75%→100%，CPU68.375°C/GPU43.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T03:41:29+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额100%→75%，CPU80.125°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T03:42:34+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额75%→100%，CPU67.875°C/GPU43.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T03:42:47+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额100%→75%，CPU80.0°C/GPU44.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T03:43:52+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额75%→100%，CPU69.25°C/GPU43.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T03:44:10+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额100%→75%，CPU80.0°C/GPU44.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T03:45:16+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额75%→100%，CPU67.875°C/GPU43.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T03:46:11+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额100%→75%，CPU80.125°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T03:47:16+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额75%→100%，CPU69.75°C/GPU43.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T03:47:33+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额100%→75%，CPU80.0°C/GPU44.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T03:48:38+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额75%→100%，CPU67.625°C/GPU43.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T03:49:23+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额100%→75%，CPU80.625°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T03:50:28+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额75%→100%，CPU70.0°C/GPU43.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T03:51:21+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额100%→75%，CPU80.0°C/GPU45.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T03:52:27+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额75%→100%，CPU67.625°C/GPU43.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T04:00:45+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额100%→75%，CPU80.0°C/GPU44.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T04:01:50+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额75%→100%，CPU69.5°C/GPU43.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T04:02:13+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额100%→75%，CPU80.0°C/GPU44.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T04:03:18+08:00：资源保护：tetris-guard-2195246-1796475406408993286 自动调整CPU配额75%→100%，CPU68.25°C/GPU43.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T04:08:18+08:00：资源保护：tetris-guard-2195246-1796475406408993286 结束：completed，已释放进程组；已提交训练事务保留。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
+
+- 2026-12-08T04:08:18+08:00：风险搜索验证已完成并生成 reports/experiments/lookahead_survival_search_20261205.json。证据：`/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/`。
