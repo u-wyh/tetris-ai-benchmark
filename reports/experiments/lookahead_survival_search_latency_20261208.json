@@ -1,0 +1,180 @@
+{
+  "at": "2026-12-08T11:29:32+08:00",
+  "seeds": [
+    3102862000,
+    3102862001,
+    3102862002
+  ],
+  "triggers_by_seed": {
+    "3102862000": {
+      "sampled": 7813,
+      "triggered": 112
+    },
+    "3102862001": {
+      "sampled": 7813,
+      "triggered": 98
+    },
+    "3102862002": {
+      "sampled": 7813,
+      "triggered": 119
+    }
+  },
+  "latency": {
+    "ordinary": {
+      "boards": 18,
+      "median_ms": {
+        "original": 9.985184529796243,
+        "survival_search": 9.994551946874708
+      },
+      "mean_added_ms": 0.021606625523418188,
+      "samples": [
+        {
+          "piece": 0,
+          "original": 7.993823965080082,
+          "survival_search": 8.081938955001533
+        },
+        {
+          "piece": 179200,
+          "original": 9.970993036404252,
+          "survival_search": 9.9774549016729
+        },
+        {
+          "piece": 358400,
+          "original": 8.989481022581458,
+          "survival_search": 9.021892095915973
+        },
+        {
+          "piece": 537600,
+          "original": 9.621446952223778,
+          "survival_search": 9.608543012291193
+        },
+        {
+          "piece": 716800,
+          "original": 9.843553067184985,
+          "survival_search": 9.890149929560721
+        },
+        {
+          "piece": 896000,
+          "original": 16.046608914621174,
+          "survival_search": 16.06686704326421
+        },
+        {
+          "piece": 0,
+          "original": 8.04793497081846,
+          "survival_search": 8.021977031603456
+        },
+        {
+          "piece": 179200,
+          "original": 16.192222014069557,
+          "survival_search": 16.222518985159695
+        },
+        {
+          "piece": 358400,
+          "original": 10.088662966154516,
+          "survival_search": 10.011648992076516
+        },
+        {
+          "piece": 537600,
+          "original": 18.919677939265966,
+          "survival_search": 18.884722026996315
+        },
+        {
+          "piece": 716800,
+          "original": 9.999376023188233,
+          "survival_search": 10.084063978865743
+        },
+        {
+          "piece": 896000,
+          "original": 10.104413027875125,
+          "survival_search": 10.165697080083191
+        },
+        {
+          "piece": 0,
+          "original": 10.336298029869795,
+          "survival_search": 10.44147601351142
+        },
+        {
+          "piece": 179200,
+          "original": 9.250891976989806,
+          "survival_search": 9.245572029612958
+        },
+        {
+          "piece": 358400,
+          "original": 9.473187965340912,
+          "survival_search": 9.530266048386693
+        },
+        {
+          "piece": 537600,
+          "original": 15.278337057679892,
+          "survival_search": 15.137122012674809
+        },
+        {
+          "piece": 716800,
+          "original": 9.454744984395802,
+          "survival_search": 9.519124985672534
+        },
+        {
+          "piece": 896000,
+          "original": 17.596805933862925,
+          "survival_search": 17.686343984678388
+        }
+      ]
+    },
+    "risky": {
+      "boards": 9,
+      "median_ms": {
+        "original": 15.230868011713028,
+        "survival_search": 88.23866804596037
+      },
+      "mean_added_ms": 74.49894693369667,
+      "samples": [
+        {
+          "piece": 9472,
+          "original": 19.982490921393037,
+          "survival_search": 94.08640710171312
+        },
+        {
+          "piece": 308608,
+          "original": 15.276883961632848,
+          "survival_search": 82.58487388957292
+        },
+        {
+          "piece": 595584,
+          "original": 22.35913905315101,
+          "survival_search": 115.98039406817406
+        },
+        {
+          "piece": 4352,
+          "original": 9.769204072654247,
+          "survival_search": 80.11098299175501
+        },
+        {
+          "piece": 317952,
+          "original": 14.960350934416056,
+          "survival_search": 100.9533170145005
+        },
+        {
+          "piece": 606848,
+          "original": 16.140003921464086,
+          "survival_search": 88.23866804596037
+        },
+        {
+          "piece": 10112,
+          "original": 8.714827010408044,
+          "survival_search": 65.97154203336686
+        },
+        {
+          "piece": 276736,
+          "original": 9.661491960287094,
+          "survival_search": 72.07376800943166
+        },
+        {
+          "piece": 616832,
+          "original": 15.230868011713028,
+          "survival_search": 102.58582909591496
+        }
+      ]
+    }
+  },
+  "scope": "Paired decision latency on saved boards and trigger frequency proxy on the earlier Lookahead E trajectories."
+}

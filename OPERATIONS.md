@@ -4602,3 +4602,17 @@
 - 2026-12-08T04:08:18+08:00：资源保护：tetris-guard-2195246-1796475406408993286 结束：completed，已释放进程组；已提交训练事务保留。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/guard_1796475406。
 
 - 2026-12-08T04:08:18+08:00：风险搜索验证已完成并生成 reports/experiments/lookahead_survival_search_20261205.json。证据：`/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/validation/`。
+
+- 2026-12-08T11:28:56+08:00：启动风险搜索版与原版的同棋盘落子耗时测量。证据：`/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/latency_20261208/`。
+
+- 2026-12-08T11:28:58+08:00：资源保护：启动受保护任务 tetris-guard-3201604-1796700538329066041，CPU亲和性[4, 6, 8, 10, 12, 14]，初始配额100%，内存上限6GiB。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/latency_20261208/guard。
+
+- 2026-12-08T11:29:00+08:00：资源保护：tetris-guard-3201604-1796700538329066041 结束：command_failed:exit-code，已释放进程组；已提交训练事务保留。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/latency_20261208/guard。
+
+- 2026-12-08T11:29:20+08:00：耗时测量首次启动缺少脚本导入路径，未生成数据；补齐路径后重试。证据：`/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/latency_20261208/guard/command.log`。
+
+- 2026-12-08T11:29:21+08:00：资源保护：启动受保护任务 tetris-guard-3201744-1796700561954477263，CPU亲和性[4, 6, 8, 10, 12, 14]，初始配额100%，内存上限6GiB。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/latency_20261208/guard_retry。
+
+- 2026-12-08T11:29:34+08:00：资源保护：tetris-guard-3201744-1796700561954477263 结束：completed，已释放进程组；已提交训练事务保留。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/latency_20261208/guard_retry。
+
+- 2026-12-08T11:29:34+08:00：完成原版 Lookahead E 与生存搜索版的同棋盘决策计时。普通局面中位数 9.99 / 9.99 ms，触发搜索局面 15.23 / 88.24 ms。原版三条百万步轨迹每 128 步抽样，满足触发条件 329 / 23,439。证据：`reports/experiments/lookahead_survival_search_latency_20261208.json`。
