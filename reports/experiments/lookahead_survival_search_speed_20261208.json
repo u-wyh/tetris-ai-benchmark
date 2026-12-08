@@ -1,0 +1,274 @@
+{
+  "at": "2026-12-08T11:45:27+08:00",
+  "scope": "Performance comparison with the selected SearchConfig and the same frozen policy weights in both implementations.",
+  "baseline_commit": "3f27cbf",
+  "methods": {
+    "geometry": "Three archived seeds. Interleaved decision timings from identical public observations with decision parity checks.",
+    "paired": "Eight archived seeds. Ordinary, risk-triggered, and highest saved boards per seed. Timed three interleaved repetitions per board. The archived original E choice, recovery decision, search triggers, and per-root ranking tuples matched.",
+    "rollout": "Two fresh 1,536-piece games and one 768-piece continuation from an archived original E loss at piece 67,286. Run order alternates by seed, with one pinned CPU and a fixed 75% quota. The action sequence, score sequence, search count, overrides, game-over status, and final core/RNG state matched per pair.",
+    "earlier_rollout_interruption": "Adaptive CPU quota changed during the first timing attempt. The rollout results come from the fixed-quota run.",
+    "fixed_guard": {
+      "cpu_quota_percent": 75,
+      "cpu_peak_c": 73.375
+    }
+  },
+  "geometry": {
+    "at": "2026-12-08T11:36:07+08:00",
+    "seeds": [
+      3102862000,
+      3102862001,
+      3102862002
+    ],
+    "timings": {
+      "ordinary": {
+        "boards": 30,
+        "matched": 30,
+        "rescue_overrides": 0,
+        "median_ms": {
+          "original_e": 9.920643991790712,
+          "before": 9.939348441548645,
+          "after": 9.931067936122417
+        },
+        "mean_ms": {
+          "original_e": 10.450467622528473,
+          "before": 10.483669474100074,
+          "after": 10.474505954577277
+        }
+      },
+      "risk": {
+        "boards": 30,
+        "matched": 30,
+        "rescue_overrides": 4,
+        "median_ms": {
+          "original_e": 13.101287535391748,
+          "before": 82.08042802289128,
+          "after": 60.32819295069203
+        },
+        "mean_ms": {
+          "original_e": 13.541466040381541,
+          "before": 82.03283884019281,
+          "after": 61.89015763423716
+        }
+      },
+      "high": {
+        "boards": 24,
+        "matched": 24,
+        "rescue_overrides": 6,
+        "median_ms": {
+          "original_e": 9.871235524769872,
+          "before": 76.03487052256241,
+          "after": 55.40112796006724
+        },
+        "mean_ms": {
+          "original_e": 11.329121747015355,
+          "before": 73.41597085178364,
+          "after": 53.86870378667178
+        }
+      }
+    },
+    "implementations": {
+      "before": "15b38696dfc740e18fb06516765286b9b13044ffd2222a6a7338fad1ea1ee0f6",
+      "after": "1f0ae10384a19529f838c0ec1dae2435f2d7071ea388b0dfdb6f78464773839e"
+    }
+  },
+  "paired": {
+    "at": "2026-12-08T11:39:46+08:00",
+    "seeds": [
+      3102862000,
+      3102862001,
+      3102862002,
+      3102862003,
+      3102862004,
+      3102862005,
+      3102862006,
+      3102862007
+    ],
+    "timings": {
+      "ordinary": {
+        "boards": 80,
+        "matched": 80,
+        "rescue_overrides": 0,
+        "median_ms": {
+          "original_e": 14.144319982733577,
+          "before": 14.487397042103112,
+          "after": 13.615004485473037
+        },
+        "mean_ms": {
+          "original_e": 14.416465398971923,
+          "before": 14.494800587999634,
+          "after": 14.296956043108366
+        }
+      },
+      "risk": {
+        "boards": 76,
+        "matched": 76,
+        "rescue_overrides": 12,
+        "median_ms": {
+          "original_e": 19.46336799301207,
+          "before": 117.79879248933867,
+          "after": 82.26725802524015
+        },
+        "mean_ms": {
+          "original_e": 21.596031920604506,
+          "before": 126.341216253901,
+          "after": 90.27625102623317
+        }
+      },
+      "high": {
+        "boards": 64,
+        "matched": 64,
+        "rescue_overrides": 12,
+        "median_ms": {
+          "original_e": 19.99374700244516,
+          "before": 121.07088248012587,
+          "after": 85.77678899746388
+        },
+        "mean_ms": {
+          "original_e": 22.27875828248216,
+          "before": 126.85684943426168,
+          "after": 93.04847037492436
+        }
+      }
+    },
+    "implementations": {
+      "before": "15b38696dfc740e18fb06516765286b9b13044ffd2222a6a7338fad1ea1ee0f6",
+      "after": "fbc56187700137dc62404c4ef2a732ece74989cef189bf28a4a341f47421437c"
+    }
+  },
+  "rollout": {
+    "at": "2026-12-08T11:45:27+08:00",
+    "cases": [
+      {
+        "at": "2026-12-08T11:43:45+08:00",
+        "seed": 3487214300,
+        "start": 0,
+        "target": 1536,
+        "order": [
+          "before",
+          "after"
+        ],
+        "match": true,
+        "implementations": {
+          "before": "15b38696dfc740e18fb06516765286b9b13044ffd2222a6a7338fad1ea1ee0f6",
+          "after": "fbc56187700137dc62404c4ef2a732ece74989cef189bf28a4a341f47421437c"
+        },
+        "pieces": 1536,
+        "score": 2253600,
+        "game_over": false,
+        "searched": 23,
+        "changed": 7,
+        "actions_sha256": "5150def2a3dcd4b65159df6b908b0fad3cbc3d6e02dda841a013c25b2311b948",
+        "scores_sha256": "78b724acc024d8136751b0fc98244a5f46c78a64f9ecf81ee363e9b27b7b8884",
+        "wall_seconds": {
+          "before": 34.305344979977235,
+          "after": 33.50359874300193
+        },
+        "cpu_seconds": {
+          "before": 25.717377422,
+          "after": 25.116466228999997
+        }
+      },
+      {
+        "at": "2026-12-08T11:44:52+08:00",
+        "seed": 3487214301,
+        "start": 0,
+        "target": 1536,
+        "order": [
+          "after",
+          "before"
+        ],
+        "match": true,
+        "implementations": {
+          "before": "15b38696dfc740e18fb06516765286b9b13044ffd2222a6a7338fad1ea1ee0f6",
+          "after": "fbc56187700137dc62404c4ef2a732ece74989cef189bf28a4a341f47421437c"
+        },
+        "pieces": 1536,
+        "score": 2209100,
+        "game_over": false,
+        "searched": 29,
+        "changed": 3,
+        "actions_sha256": "0d75c5207ed365293ce38c8402a03161f3233326996bd41ab72f388413976e99",
+        "scores_sha256": "669c70a97ab10f6a1b4cbeeee2a316cafcbf0deaeb08d10c4b12f0830fc6c70b",
+        "wall_seconds": {
+          "after": 33.436839075991884,
+          "before": 34.150446287938394
+        },
+        "cpu_seconds": {
+          "after": 25.06336848400001,
+          "before": 25.598574078
+        }
+      },
+      {
+        "at": "2026-12-08T11:45:27+08:00",
+        "seed": 3102862003,
+        "start": 67286,
+        "target": 768,
+        "order": [
+          "before",
+          "after"
+        ],
+        "match": true,
+        "implementations": {
+          "before": "15b38696dfc740e18fb06516765286b9b13044ffd2222a6a7338fad1ea1ee0f6",
+          "after": "fbc56187700137dc62404c4ef2a732ece74989cef189bf28a4a341f47421437c"
+        },
+        "pieces": 768,
+        "score": 97455600,
+        "game_over": false,
+        "searched": 7,
+        "changed": 2,
+        "actions_sha256": "96924f3d1820b8e9324e6a65db87c4028889aaba58a7e30a2d651bfa55d97d07",
+        "scores_sha256": "94235ca78b2e7deebd58c0cc78e65bf295da85c6e33b53f10ab2ea1cb2210824",
+        "wall_seconds": {
+          "before": 16.830992085975595,
+          "after": 16.546399259008467
+        },
+        "cpu_seconds": {
+          "before": 12.613626525,
+          "after": 12.404264842000003
+        }
+      }
+    ],
+    "implementations": {
+      "before": "15b38696dfc740e18fb06516765286b9b13044ffd2222a6a7338fad1ea1ee0f6",
+      "after": "fbc56187700137dc62404c4ef2a732ece74989cef189bf28a4a341f47421437c"
+    },
+    "total_wall_seconds": {
+      "before": 85.28678335389122,
+      "after": 83.48683707800228
+    },
+    "total_cpu_seconds": {
+      "before": 63.929578025,
+      "after": 62.58409955500001
+    },
+    "cpu_affinity": [
+      4
+    ]
+  },
+  "summary": {
+    "paired_risk_median_time_reduction": 0.3016290210896201,
+    "paired_high_median_time_reduction": 0.29151595131435193,
+    "rollout_wall_time_reduction": 0.02110463315775668,
+    "rollout_cpu_time_reduction": 0.021046259205306117,
+    "estimated_risk_search_savings_minutes_per_million": 8.437059004154554,
+    "estimate_trigger_rate_from_prior_original_e_sample": 0.014036435001493238
+  },
+  "tests": {
+    "passed": 202,
+    "files": [
+      "tests/test_lookahead_survival_search_speed.py",
+      "tests/test_fast_legal_edges.py"
+    ]
+  },
+  "raw_evidence_path": "/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/speed_20261208",
+  "evidence_sha256": {
+    "profile_reference.py": "f69472657fdb3e5b6e949d2ff578e7d3506f12bebc5d3d19918e8847a9250300",
+    "before.pstats": "3e89612c146c2e9945991a29db4646feef2a80d88971be3df3c78dab058a0ebd",
+    "paired.py": "f03915eaee603d95ad9cac237d0d91158ac81ef39d67799d280659d8add22300",
+    "rollout_fixed.py": "1d9e67209536601c96d15e85af34862e5a40baaa5ee89776790a2c11b3afa542",
+    "fixed_cpu.json": "b85149c60ce1655d964e1c3d11607c6eecdadd8748b112fd21469bccd1837cae",
+    "geometry.json": "186e82b472d6e941684567e63d1d37b9766b6a3bc1a94938d63e3b9e40ae332d",
+    "cached.json": "663c8d912c7101b1fd0884ddb4cbc143477454cbd90712ebc86f06063e8ea37c",
+    "rollout_fixed/report.json": "7f6858c99c441754443781829cd7c2b17377d8a1f624ef80a772bb03be4bade0"
+  }
+}

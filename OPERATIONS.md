@@ -4616,3 +4616,45 @@
 - 2026-12-08T11:29:34+08:00：资源保护：tetris-guard-3201744-1796700561954477263 结束：completed，已释放进程组；已提交训练事务保留。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/latency_20261208/guard_retry。
 
 - 2026-12-08T11:29:34+08:00：完成原版 Lookahead E 与生存搜索版的同棋盘决策计时。普通局面中位数 9.99 / 9.99 ms，触发搜索局面 15.23 / 88.24 ms。原版三条百万步轨迹每 128 步抽样，满足触发条件 329 / 23,439。证据：`reports/experiments/lookahead_survival_search_latency_20261208.json`。
+
+- 2026-12-08T11:32:57+08:00：启动新版风险搜索提速定位，固定已验证实现与存档棋盘做基准。证据：`/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/speed_20261208/`。
+
+- 2026-12-08T11:32:58+08:00：资源保护：启动受保护任务 tetris-guard-3202725-1796700778683037520，CPU亲和性[4, 6, 8, 10, 12, 14]，初始配额100%，内存上限6GiB。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/speed_20261208/profile_guard。
+
+- 2026-12-08T11:33:06+08:00：资源保护：tetris-guard-3202725-1796700778683037520 结束：completed，已释放进程组；已提交训练事务保留。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/speed_20261208/profile_guard。
+
+- 2026-12-08T11:35:25+08:00：完成热点定位并启动第一轮对照，复用落点的棋盘计算并简化模拟状态复制。证据：`/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/speed_20261208/profile_guard/`、`/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/speed_20261208/geometry_guard/`。
+
+- 2026-12-08T11:35:27+08:00：资源保护：启动受保护任务 tetris-guard-3203318-1796700927106972756，CPU亲和性[4, 6, 8, 10, 12, 14]，初始配额100%，内存上限6GiB。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/speed_20261208/geometry_guard。
+
+- 2026-12-08T11:36:09+08:00：资源保护：tetris-guard-3203318-1796700927106972756 结束：completed，已释放进程组；已提交训练事务保留。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/speed_20261208/geometry_guard。
+
+- 2026-12-08T11:37:06+08:00：首轮同盘对照 84 个样本落子一致，危险局面中位耗时 82.08→60.33 ms；加入同轮合法分支复用后启动扩大对照并逐根核对排序。证据：`/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/speed_20261208/geometry.json`、`/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/speed_20261208/cached_guard/`。
+
+- 2026-12-08T11:37:07+08:00：资源保护：启动受保护任务 tetris-guard-3203814-1796701027670597508，CPU亲和性[4, 6, 8, 10, 12, 14]，初始配额100%，内存上限6GiB。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/speed_20261208/cached_guard。
+
+- 2026-12-08T11:37:19+08:00：资源保护：tetris-guard-3203814-1796701027670597508 自动调整CPU配额100%→75%，CPU81.75°C/GPU46.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/speed_20261208/cached_guard。
+
+- 2026-12-08T11:38:19+08:00：资源保护：tetris-guard-3203814-1796701027670597508 自动调整CPU配额75%→50%，CPU80.125°C/GPU41.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/speed_20261208/cached_guard。
+
+- 2026-12-08T11:39:24+08:00：资源保护：tetris-guard-3203814-1796701027670597508 自动调整CPU配额50%→75%，CPU56.625°C/GPU37.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/speed_20261208/cached_guard。
+
+- 2026-12-08T11:39:49+08:00：资源保护：tetris-guard-3203814-1796701027670597508 结束：completed，已释放进程组；已提交训练事务保留。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/speed_20261208/cached_guard。
+
+- 2026-12-08T11:40:14+08:00：扩大同盘对照完成，220 个样本的落子和逐根排序完全一致；202 项定向测试通过。启动两条新开局及一条存档临死前续跑的端到端计时，逐步比较落子和得分。证据：`/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/speed_20261208/cached.json`、`/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/speed_20261208/rollout_guard/`。
+
+- 2026-12-08T11:40:15+08:00：资源保护：启动受保护任务 tetris-guard-3204882-1796701215902920812，CPU亲和性[4, 6, 8, 10, 12, 14]，初始配额100%，内存上限6GiB。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/speed_20261208/rollout_guard。
+
+- 2026-12-08T11:40:46+08:00：资源保护：tetris-guard-3204882-1796701215902920812 自动调整CPU配额100%→75%，CPU80.25°C/GPU47.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/speed_20261208/rollout_guard。
+
+- 2026-12-08T11:41:58+08:00：资源保护：tetris-guard-3204882-1796701215902920812 自动调整CPU配额75%→100%，CPU65.5°C/GPU40.0°C。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/speed_20261208/rollout_guard。
+
+- 2026-12-08T11:42:20+08:00：首段完整轨迹对拍通过。温控在计时途中把 CPU 配额由 100% 调至 75%，中止该次耗时对照；准备固定 75% 配额、同一 CPU 核心重测，另外记录进程 CPU 时间。证据：`/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/speed_20261208/rollout_guard/`、`/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/speed_20261208/rollout/seed_3487214300.json`。
+
+- 2026-12-08T11:42:20+08:00：资源保护：tetris-guard-3204882-1796701215902920812 结束：interrupted，已释放进程组；已提交训练事务保留。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/speed_20261208/rollout_guard。
+
+- 2026-12-08T11:42:34+08:00：资源保护：启动受保护任务 tetris-guard-3205724-1796701354819915973，CPU亲和性[4, 6, 8, 10, 12, 14]，初始配额75%，内存上限6GiB。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/speed_20261208/fixed_guard。
+
+- 2026-12-08T11:45:28+08:00：资源保护：tetris-guard-3205724-1796701354819915973 结束：completed，已释放进程组；已提交训练事务保留。证据：/media/wyh/u/tetris-ai-benchmark-runs/lookahead_survival_search_20261205/speed_20261208/fixed_guard。
+
+- 2026-12-08T11:45:27+08:00：固定 CPU 核心及 75% 配额的完整走棋对照完成，三段共 3,840 步的动作、得分、存活和终局状态完全一致，耗时 85.29→83.49 秒。220 次存档棋盘对照逐根搜索评分及落子一致，风险触发局面中位耗时 117.80→82.27 ms。证据：`reports/experiments/lookahead_survival_search_speed_20261208.json`。
