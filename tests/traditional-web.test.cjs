@@ -59,3 +59,20 @@ test("pause, mode switching, and version 6 save restore", () => {
   restored.run("setMode('v1')");
   assert.equal(restored.run("aiEnabled && aiPlan.length > 0"), true);
 });
+
+test("save restore rejects impossible coordinates and preserves block-out results", () => {
+  const saveKey = "neonBlocksGameV1";
+  const original = game();
+  original.run("resetGame({seed:9}); active = makePiece('O'); active.y = 4; saveGame()");
+  const saved = JSON.parse(original.storage.get(saveKey));
+  const impossible = { ...saved, active: { ...saved.active, y: -1000000 } };
+  assert.equal(original.run(`validSavedGame(${JSON.stringify(impossible)})`), false);
+
+  const row = saved.active.matrix.findIndex(cells => cells.some(Boolean));
+  const column = saved.active.matrix[row].findIndex(Boolean);
+  saved.board[saved.active.y + row][saved.active.x + column] = "T";
+  assert.equal(game(new Map([[saveKey, JSON.stringify(saved)]])).run("state"), "ready");
+
+  saved.state = "over";
+  assert.equal(game(new Map([[saveKey, JSON.stringify(saved)]])).run("state"), "over");
+});

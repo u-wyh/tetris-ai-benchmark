@@ -250,3 +250,9 @@
 - 2026-12-04T11:24:25+08:00：`main` 的文档和 CI 已推送并通过托管验证（run `47258655666`）。已创建 `archive/hardware-safe-autonomy-20261204` 并原子删除研发远端分支；GitHub 读回仅有 `main` 和 Dependabot PR 的临时分支。证据：`reports/repository-maintenance-20261204.md`。
 
 - 2026-12-04T14:18:56+08:00：首次 GitHub 设备码过期，重新授权后为 `main` 启用防强推和防删除保护，对管理员同样生效。GitHub API 读回确认。证据：`reports/repository-maintenance-20261204.md` 的主分支保护记录。
+
+- 2026-12-10T10:03:12+08:00：减少浏览器合法落点去重时的坐标分配，保留原动作编号与路径顺序。浏览器测试 68 项、跨语言一致性测试 6 项通过。证据：`tetris-game/legal-placements.js`、`tests/parity/`。
+
+- 2026-12-10T10:31:14+08:00：补充仓库首页的固定 Seed 演示路线，并链接评测报告。证据为 `README.md`。
+
+- 2026-12-10T14:28:20+08:00：校验网页存档中的活动方块位置，拒绝越界坐标或与堆叠方块重叠的活动对局，保留触顶结算存档。Node 测试 69 项与跨语言 Parity 6 项通过。证据见 `tetris-game/game.js` 与 `tests/traditional-web.test.cjs`。

@@ -894,7 +894,10 @@ function validSavedGame(saved) {
     && rotationFromMatrix(saved.active.type, saved.active.matrix) !== null
     && (saved.version < 3 || JSON.stringify(pieceMatrix(saved.active.type, saved.active.rotation)) === JSON.stringify(saved.active.matrix))
     && Number.isInteger(saved.active.x)
+    && saved.active.x >= -saved.active.matrix.length && saved.active.x < COLS
     && Number.isInteger(saved.active.y)
+    && saved.active.y >= -ROWS && saved.active.y < ROWS
+    && (saved.state === "over" || !collidesOnBoard(saved.board, saved.active.x, saved.active.y, saved.active.matrix))
     && Array.isArray(saved.queue)
     && saved.queue.every(validPieceType)
     && Array.isArray(saved.bag)
