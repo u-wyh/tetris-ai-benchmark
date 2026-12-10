@@ -51,7 +51,8 @@ function searchPlacementBranch(observation, hold, stats) {
       if (value) cells.push([dx, dy]);
     }));
     return { cells, minX: Math.min(...cells.map(cell => cell[0])),
-      minY: Math.min(...cells.map(cell => cell[1])) };
+      minY: Math.min(...cells.map(cell => cell[1])),
+      cellOffsets: cells.map(([dx, dy]) => dy * COLS + dx) };
   });
   const first = { x: piece.x, y: piece.y,
     rotation: ROTATION_STATES.indexOf(piece.rotation), parent: null, step: null };
@@ -76,12 +77,12 @@ function searchPlacementBranch(observation, hold, stats) {
     const x = node.x + shape.minX;
     const y = node.y + shape.minY;
     if (x < 0 || x >= COLS || y < PLACEMENT_MIN_Y || y > PLACEMENT_MAX_Y) return;
-    const cells = shape.cells.map(([dx, dy]) => ({ x: node.x + dx, y: node.y + dy }))
-      .sort((a, b) => a.y - b.y || a.x - b.x);
     const actionId = encodeAction(hold, node.rotation, x, y);
-    const cellKey = cells.map(cell => cell.y * COLS + cell.x).join(",");
+    const origin = node.y * COLS + node.x;
+    const cellKey = shape.cellOffsets.map(offset => origin + offset).join(",");
     const previous = byCells.get(cellKey);
     if (previous && previous.actionId <= actionId) return;
+    const cells = shape.cells.map(([dx, dy]) => ({ x: node.x + dx, y: node.y + dy }));
     byCells.set(cellKey, { actionId, hold, rotation: node.rotation, x, y, occupiedCells: cells,
       path: placementPath(node, hold, "HardDrop") });
   }
