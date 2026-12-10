@@ -16,6 +16,10 @@ python3 -m http.server 8080 --bind 127.0.0.1 --directory tetris-game
 
 PPO 30M、BC Champion 和 Hybrid B12 需要本地冻结模型与 Python 推理服务。模型 SHA-256 和环境要求见 [v1.0.0 发布清单](reports/releases/v1.0.0.md)，服务启动方法见 [网页说明](tetris-game/README.md)。
 
+## 展示一次可复现的对比
+
+在浏览器输入同一个 Seed，分别用 V2 Hold-only 和 V2 Beam-8 开始游戏。记录分数、消行和游戏结束状态，查看相同开局下不同策略如何选择。完整评测使用固定种子集合和块数上限，数据字段与复现入口见 [实验报告索引](reports/README.md)。
+
 ## 评测规则
 
 - JavaScript 与 Python 共享 1840 个 Action ID 和合法落点语义。每个动作执行一个方块的完整合法落点，可包含 Hold。
